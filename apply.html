@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Get Your Profile Analyzed — Ata Marketing</title>
+  <title data-en="Free profile review — Ata Marketing">Gratis profielanalyse — Ata Marketing</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -188,14 +188,15 @@
       .apply-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
     }
   </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
 
   <!-- ══════════ NAV ══════════ -->
-  <nav style="position:sticky;top:0;z-index:50;background:rgba(26,24,20,0.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:0.5px solid rgba(200,169,110,0.12);">
-    <div style="max-width:1080px;margin:0 auto;padding:0 28px;height:60px;display:flex;align-items:center;justify-content:space-between;">
+  <nav>
+    <div class="nav-inner">
       <a href="index.html" class="logo-wrap" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
-        <div style="position:relative;background:#2a2a2a;border-radius:10px;padding:8px 10px;display:flex;align-items:flex-end;gap:3px;height:36px;">
+        <div style="position:relative;background:#2a2a2a;border-radius:10px;padding:8px 10px;display:flex;align-items:flex-end;gap:3px;height:36px;flex-shrink:0;">
           <div style="background:#f0ece4;width:6px;height:10px;border-radius:2px;"></div>
           <div class="bar-mid" style="background:#f0ece4;width:6px;height:16px;border-radius:2px;"></div>
           <div style="background:#f0ece4;width:6px;height:22px;border-radius:2px;"></div>
@@ -205,11 +206,16 @@
           </svg>
         </div>
         <div>
-          <div style="font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:#f0ece4;letter-spacing:-0.3px;line-height:1;">Ata Marketing</div>
-          <div style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#c8a96e;margin-top:2px;">Local SEO Specialists</div>
+          <div class="nav-logo-text" style="font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:#f0ece4;letter-spacing:-0.3px;line-height:1;">Ata Marketing</div>
+          <div class="nav-sub" style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#c8a96e;margin-top:2px;" data-en="Local SEO specialist">Lokale SEO-specialist</div>
         </div>
       </a>
-      <a href="apply.html" class="btn-gold">Get Started</a>
+      <div class="nav-links">
+        <a href="/#services" data-en="Services">Diensten</a>
+        <a href="/#about" data-en="About">Over mij</a>
+        <a href="/#results" data-en="Results">Resultaten</a>
+      </div>
+      <a href="/apply" class="btn-gold nav-cta" data-en="Get Started">Aan de slag</a>
     </div>
   </nav>
 
@@ -219,25 +225,24 @@
 
       <!-- Left: Copy -->
       <div style="padding-top:8px;">
-        <div data-a style="margin-bottom:16px;"><span class="sec-label">Free Stuff</span></div>
-        <h1 data-a data-d="1" style="font-family:'Playfair Display',serif;font-size:52px;font-weight:900;line-height:1.02;letter-spacing:-0.03em;color:#f0ece4;margin-bottom:28px;">
-          Get Your<br>Profile<br><em style="color:#c8a96e;">Analyzed</em>
+        <div data-a style="margin-bottom:16px;"><span class="sec-label"><span data-en="Free review">Gratis analyse</span></span></div>
+        <h1 data-a data-d="1" style="font-family:'Playfair Display',serif;font-size:46px;font-weight:900;line-height:1.02;letter-spacing:-0.03em;color:#f0ece4;margin-bottom:28px;">
+          <span data-en="Get Your&lt;br&gt;Profile&lt;br&gt;&lt;em&gt;Analyzed&lt;/em&gt;">Laat je <em>bedrijfsprofiel</em> analyseren</span>
         </h1>
-        <p data-a data-d="2" style="font-size:15px;color:#888;line-height:1.75;margin-bottom:24px;font-weight:300;">
-          Fill out the form and we'll record a personalized video showing the exact things that need to change so your business ranks in the top 3 within your area.
+        <p data-a data-d="2" style="font-size:15px;color:#c0bab0;line-height:1.75;margin-bottom:24px;font-weight:300;">
+          <span data-en="Fill out the form and I’ll record a personalised video showing exactly what needs to change to get your business into the top 3 on Google Maps in your area.">Vul het formulier in. Ik neem een persoonlijke video op waarin ik je precies laat zien wat je moet veranderen om met je bedrijf in de top 3 van Google Maps in jouw regio te komen.</span>
         </p>
         <!-- Social proof badges -->
         <div data-a data-d="3" style="display:flex;flex-direction:column;gap:10px;">
-          <div class="stat-badge"><div class="stat-dot"></div>50+ satisfied clients</div>
-          <div class="stat-badge"><div class="stat-dot"></div>4+ years of experience</div>
-          <div class="stat-badge"><div class="stat-dot"></div><strong style="color:#f0ece4;font-weight:500;">Results within 90 days — guaranteed</strong></div>
+          <div class="stat-badge"><div class="stat-dot"></div><span data-en="4+ years of experience">Meer dan 4 jaar ervaring</span></div>
+          <div class="stat-badge"><div class="stat-dot"></div><strong style="color:#f0ece4;font-weight:500;"><span data-en="Top 3 on Google Maps within 90 days. Guaranteed.">Binnen 90 dagen in de top 3 van Google Maps. Gegarandeerd.</span></strong></div>
         </div>
       </div>
 
       <!-- Right: Form -->
       <div data-a data-d="2" class="card-surface" style="padding:32px 28px;box-shadow:0 8px 48px rgba(0,0,0,0.4),0 1px 4px rgba(0,0,0,0.3);">
-        <div id="form-success" style="display:none;text-align:center;padding:48px 24px;">
-          <div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#f0ece4;line-height:1.4;">Congratulations, you will rank top 3 in Google in 90 days.</div>
+        <div id="form-success" role="status" style="display:none;text-align:center;padding:48px 24px;">
+          <div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#f0ece4;line-height:1.4;"><span data-en="Congratulations! Your business will rank in the top 3 on Google Maps within 90 days.">Gefeliciteerd! Je bedrijf staat binnen 90 dagen in de top 3 van Google Maps.</span></div>
         </div>
         <form id="apply-form" action="https://formsubmit.co/ata.marketing@hotmail.com" method="POST" autocomplete="on" style="display:flex;flex-direction:column;gap:14px;">
           <input type="hidden" name="_subject" value="New Profile Analysis Request — Ata Marketing">
@@ -246,68 +251,68 @@
           <!-- Row: First + Last name -->
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
             <div>
-              <label class="field-label">First Name <span style="color:#c8a96e;">*</span></label>
-              <input class="field" type="text" name="first_name" id="first_name" placeholder="First name" required autocomplete="given-name">
+              <label class="field-label" for="first_name"><span data-en="First name">Voornaam</span> <span style="color:#c8a96e;">*</span></label>
+              <input class="field" type="text" name="first_name" id="first_name" placeholder="Voornaam" data-placeholder-en="First name" required autocomplete="given-name">
             </div>
             <div>
-              <label class="field-label">Last Name <span style="color:#c8a96e;">*</span></label>
-              <input class="field" type="text" name="last_name" id="last_name" placeholder="Last name" required autocomplete="family-name">
+              <label class="field-label" for="last_name"><span data-en="Last name">Achternaam</span> <span style="color:#c8a96e;">*</span></label>
+              <input class="field" type="text" name="last_name" id="last_name" placeholder="Achternaam" data-placeholder-en="Last name" required autocomplete="family-name">
             </div>
           </div>
 
           <!-- Business email -->
           <div>
-            <label class="field-label">Business Email <span style="color:#c8a96e;">*</span></label>
-            <input class="field" type="email" name="email" id="email" placeholder="you@yourbusiness.com" required autocomplete="email">
+            <label class="field-label" for="email"><span data-en="Business email">Zakelijk e-mailadres</span> <span style="color:#c8a96e;">*</span></label>
+            <input class="field" type="email" name="email" id="email" placeholder="naam@bedrijf.be" data-placeholder-en="you@business.com" required autocomplete="email">
           </div>
 
           <!-- Row: Phone code + number -->
           <div style="display:grid;grid-template-columns:100px 1fr;gap:10px;">
             <div>
-              <label class="field-label">Code</label>
+              <label class="field-label" for="phone-code-btn"><span data-en="Code">Landcode</span></label>
               <div class="custom-select-wrap" id="phone-code-wrap">
                 <button type="button" class="custom-select-btn phone-code-btn" id="phone-code-btn" aria-haspopup="listbox" aria-expanded="false">
                   <span id="phone-code-display" class="custom-select-placeholder">🌍 +--</span>
                   <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                 </button>
                 <div class="custom-select-dropdown" id="phone-code-dropdown" role="listbox">
-                  <input class="custom-select-search" type="text" placeholder="Search country…" id="phone-code-search" autocomplete="off">
+                  <input class="custom-select-search" type="text" placeholder="Zoek een land…" data-placeholder-en="Search for a country…" id="phone-code-search" autocomplete="off">
                   <div class="custom-select-list" id="phone-code-list"></div>
-                  <div class="no-results" id="phone-code-noresults">No results</div>
+                  <div class="no-results" id="phone-code-noresults"><span data-en="No results">Geen resultaten</span></div>
                 </div>
                 <input type="hidden" name="phone_code" id="phone-code-value" autocomplete="tel-country-code" required>
               </div>
             </div>
             <div>
-              <label class="field-label">Phone Number <span style="color:#c8a96e;">*</span></label>
-              <input class="field" type="tel" name="phone" id="phone" placeholder="(555) 000-0000" required autocomplete="tel-national">
+              <label class="field-label" for="phone"><span data-en="Phone number">Telefoonnummer</span> <span style="color:#c8a96e;">*</span></label>
+              <input class="field" type="tel" name="phone" id="phone" placeholder="470 12 34 56" data-placeholder-en="555 123 4567" required autocomplete="tel-national">
             </div>
           </div>
 
           <!-- Row: Website + Company name -->
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
             <div>
-              <label class="field-label">Website <span style="color:#c8a96e;">*</span></label>
-              <input class="field" type="url" name="website" id="website" placeholder="yourbusiness.com" required autocomplete="url">
+              <label class="field-label" for="website"><span data-en="Website">Website</span> <span style="color:#c8a96e;">*</span></label>
+              <input class="field" type="url" name="website" id="website" placeholder="https://voorbeeld.be" data-placeholder-en="https://example.com" required autocomplete="url">
             </div>
             <div>
-              <label class="field-label">Company Name <span style="color:#c8a96e;">*</span></label>
-              <input class="field" type="text" name="company" id="company" placeholder="Your Business LLC" required autocomplete="organization">
+              <label class="field-label" for="company"><span data-en="Business name">Bedrijfsnaam</span> <span style="color:#c8a96e;">*</span></label>
+              <input class="field" type="text" name="company" id="company" placeholder="Bedrijfsnaam" data-placeholder-en="Business name" required autocomplete="organization">
             </div>
           </div>
 
           <!-- Country -->
           <div>
-            <label class="field-label">Country <span style="color:#c8a96e;">*</span></label>
+            <label class="field-label" for="country-btn"><span data-en="Country">Land</span> <span style="color:#c8a96e;">*</span></label>
             <div class="custom-select-wrap" id="country-wrap">
               <button type="button" class="custom-select-btn" id="country-btn" aria-haspopup="listbox" aria-expanded="false">
-                <span id="country-display" class="custom-select-placeholder">Select country</span>
+                <span id="country-display" class="custom-select-placeholder"><span data-en="Select a country">Kies een land</span></span>
                 <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
               </button>
               <div class="custom-select-dropdown" id="country-dropdown" role="listbox">
-                <input class="custom-select-search" type="text" placeholder="Search or type country…" id="country-search" autocomplete="off">
+                <input class="custom-select-search" type="text" placeholder="Zoek een land…" data-placeholder-en="Search for a country…" id="country-search" autocomplete="off">
                 <div class="custom-select-list" id="country-list"></div>
-                <div class="no-results" id="country-noresults">No results</div>
+                <div class="no-results" id="country-noresults"><span data-en="No results">Geen resultaten</span></div>
               </div>
               <input type="hidden" name="country" id="country-value" autocomplete="country-name" required>
             </div>
@@ -315,35 +320,36 @@
 
           <!-- City -->
           <div>
-            <label class="field-label">City <span style="color:#c8a96e;">*</span></label>
-            <input class="field" type="text" id="city-field" name="city" placeholder="Your city" required autocomplete="address-level2">
+            <label class="field-label" for="city-field"><span data-en="Town or city">Gemeente</span> <span style="color:#c8a96e;">*</span></label>
+            <input class="field" type="text" id="city-field" name="city" placeholder="Je gemeente" data-placeholder-en="Your town or city" required autocomplete="address-level2">
           </div>
 
           <!-- Timeline -->
           <div>
-            <label class="field-label" style="margin-bottom:10px;">By when do you want to solve this? <span style="color:#c8a96e;">*</span></label>
+            <label class="field-label" style="margin-bottom:10px;"><span data-en="By when do you want to solve this?">Wanneer wil je dit opgelost hebben?</span> <span style="color:#c8a96e;">*</span></label>
             <div class="radio-group" style="flex-wrap:wrap;">
               <label class="radio-opt">
                 <input type="radio" name="timeline" value="today" checked>
                 <div class="radio-dot"></div>
-                Today
+                <span data-en="Today">Vandaag</span>
               </label>
               <label class="radio-opt">
                 <input type="radio" name="timeline" value="tomorrow">
                 <div class="radio-dot"></div>
-                Tomorrow
+                <span data-en="Tomorrow">Morgen</span>
               </label>
               <label class="radio-opt">
                 <input type="radio" name="timeline" value="fewweeks">
                 <div class="radio-dot"></div>
-                In a few weeks
+                <span data-en="In a few weeks">Over enkele weken</span>
               </label>
             </div>
           </div>
 
-          <!-- Submit -->
+          <p id="selection-error" hidden data-en="Choose a calling code and a country.">Kies een landcode en een land.</p>
+          <p role="alert" hidden data-en="Your request could not be sent. Please try again or email me at ata.marketing@hotmail.com.">Je aanvraag kon niet worden verzonden. Probeer het opnieuw of mail me op ata.marketing@hotmail.com.</p>
           <button type="submit" class="btn-submit" style="margin-top:6px;">
-            Submit
+            <span data-en="Send request">Aanvraag versturen</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a1814" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M7 17L17 7"/><path d="M7 7h10v10"/>
             </svg>
@@ -418,10 +424,17 @@
           return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
         }
 
+        const names = new Intl.DisplayNames(['nl'], { type: 'region' })
+        function countryName(country) {
+          if (document.documentElement.lang === 'en') return country.name
+          const region = Array.from(country.flag, flag => String.fromCharCode(flag.codePointAt(0) - 127397)).join('')
+          return names.of(region)
+        }
+
         function countryMatches(opt, q) {
           if (!q) return true;
           const nq = norm(q);
-          if (norm(opt.name).includes(nq)) return true;
+          if (norm(opt.name).includes(nq) || norm(countryName(opt)).includes(nq)) return true;
           if (opt.code && opt.code.includes(q)) return true;
           if (opt.aliases && opt.aliases.some(a => norm(a).includes(nq))) return true;
           return false;
@@ -450,6 +463,15 @@
             list.appendChild(el);
             optEls.push(el);
           });
+
+          document.addEventListener('languagechange', () => {
+            options.forEach((country, index) => {
+              optEls[index].innerHTML = renderOption(country)
+            })
+            const selected = list.querySelector('.selected')
+            if (selected) onSelect(options[selected.dataset.idx], selected, btn, dropdown)
+            filterList(search.value, false)
+          })
 
           // Open / close
           btn.addEventListener('click', () => {
@@ -534,7 +556,7 @@
           listId: 'phone-code-list',
           noResultsId: 'phone-code-noresults',
           options: COUNTRIES,
-          renderOption: (c) => `<span class="opt-flag">${c.flag}</span><span>${c.name}</span><span class="opt-code">${c.code}</span>`,
+          renderOption: (c) => `<span class="opt-flag">${c.flag}</span><span>${countryName(c)}</span><span class="opt-code">${c.code}</span>`,
           onSelect: (c, el, btn, dropdown) => {
             document.getElementById('phone-code-display').textContent = `${c.flag} ${c.code}`;
             document.getElementById('phone-code-display').classList.remove('custom-select-placeholder');
@@ -553,9 +575,9 @@
           listId: 'country-list',
           noResultsId: 'country-noresults',
           options: COUNTRIES,
-          renderOption: (c) => `<span class="opt-flag">${c.flag}</span><span>${c.name}</span>`,
+          renderOption: (c) => `<span class="opt-flag">${c.flag}</span><span>${countryName(c)}</span>`,
           onSelect: (c, el, btn, dropdown) => {
-            document.getElementById('country-display').textContent = `${c.flag}  ${c.name}`;
+            document.getElementById('country-display').textContent = `${c.flag}  ${countryName(c)}`;
             document.getElementById('country-display').classList.remove('custom-select-placeholder');
             document.getElementById('country-value').value = c.name;
             dropdown.querySelectorAll('.custom-select-option').forEach(o => o.classList.remove('selected'));
@@ -563,19 +585,6 @@
           }
         });
 
-          document.getElementById('apply-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            var form = document.getElementById('apply-form');
-            var data = new FormData(form);
-            fetch('https://formsubmit.co/ajax/ata.marketing@hotmail.com', {
-              method: 'POST',
-              headers: { 'Accept': 'application/json' },
-              body: data
-            }).finally(function() {
-              form.style.display = 'none';
-              document.getElementById('form-success').style.display = 'block';
-            });
-          });
         </script>
       </div>
     </div>
@@ -583,7 +592,7 @@
 
   <!-- ══════════ FAQ ══════════ -->
   <section style="max-width:1080px;margin:0 auto;padding:0 28px 104px;">
-    <div class="card-surface" style="padding:56px 48px;position:relative;overflow:hidden;">
+    <div class="card-surface faq-card" style="padding:56px 48px;position:relative;overflow:hidden;">
       <!-- Background glow -->
       <div style="position:absolute;top:0;left:50%;transform:translateX(-50%);width:500px;height:200px;background:radial-gradient(ellipse at center top,rgba(200,169,110,0.05) 0%,transparent 70%);pointer-events:none;"></div>
 
@@ -594,11 +603,11 @@
             <circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/>
           </svg>
         </div>
-        <span style="font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:#c8a96e;">Questions</span>
+        <span style="font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:#c8a96e;"><span data-en="Questions">Vragen</span></span>
       </div>
 
       <h2 data-a data-d="1" style="font-family:'Playfair Display',serif;font-size:36px;font-weight:900;letter-spacing:-0.03em;color:#f0ece4;text-align:center;margin-bottom:40px;line-height:1.1;">
-        Frequently Asked <em>Questions</em>
+        <span data-en="Frequently asked questions">Veelgestelde vragen</span>
       </h2>
 
       <!-- FAQ items -->
@@ -606,74 +615,74 @@
 
         <details data-a class="faq-item">
           <summary>
-            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">1. How do I know this will actually work for my business?</span>
+            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">1. <span data-en="How do I know this will actually work for my business?">Hoe weet ik of dit voor mijn bedrijf werkt?</span></span>
             <div class="faq-plus">
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round">
                 <line x1="6" y1="0" x2="6" y2="12"/><line x1="0" y1="6" x2="12" y2="6"/>
               </svg>
             </div>
           </summary>
-          <div class="faq-body">We've helped 50+ local businesses across dozens of industries claim top 3 spots on Google Maps. Before we work together, we'll do a free analysis of your profile and market to confirm there's a clear path to the top. If we don't believe we can get you there, we'll tell you upfront.</div>
+          <div class="faq-body" data-en="Before we work together, I’ll analyse your profile and market for free to see if there’s a clear path to the top 3 on Google Maps. If I don’t believe I can get you there, I’ll tell you upfront.">Voor we samenwerken, analyseer ik gratis je profiel en je markt om te bepalen hoe je de top 3 op Google Maps kunt bereiken. Als ik denk dat dit niet haalbaar is, zeg ik het je meteen.</div>
         </details>
 
         <details data-a class="faq-item">
           <summary>
-            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">2. What does this actually cost?</span>
+            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">2. <span data-en="What does this actually cost?">Wat kost het precies?</span></span>
             <div class="faq-plus">
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round">
                 <line x1="6" y1="0" x2="6" y2="12"/><line x1="0" y1="6" x2="12" y2="6"/>
               </svg>
             </div>
           </summary>
-          <div class="faq-body">Pricing depends on your market, competition level, and the package that fits your goals. We discuss this transparently on the strategy call — no hidden fees, no surprise charges. You'll know the full number before signing anything.</div>
+          <div class="faq-body" data-en="Pricing depends on your market, competition level and the package that fits your goals. I’ll discuss this with you on the strategy call. You’ll know the full cost before signing anything.">De prijs hangt af van je markt, de concurrentie en het pakket dat bij je doelen past. Ik bespreek dit tijdens het strategiegesprek. Je kent de volledige prijs voordat je iets ondertekent.</div>
         </details>
 
         <details data-a class="faq-item">
           <summary>
-            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">3. Do I need to be tech-savvy to get started?</span>
+            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">3. <span data-en="Do I need to be tech-savvy to get started?">Heb ik technische kennis nodig om te beginnen?</span></span>
             <div class="faq-plus">
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round">
                 <line x1="6" y1="0" x2="6" y2="12"/><line x1="0" y1="6" x2="12" y2="6"/>
               </svg>
             </div>
           </summary>
-          <div class="faq-body">Not at all. We handle everything technical. You'll get step-by-step instructions for granting us access and after that, you can focus on running your business while we do the rest.</div>
+          <div class="faq-body" data-en="Not at all. I handle everything technical. You’ll get step-by-step instructions for granting me access and after that, you can focus on running your business while I do the rest.">Helemaal niet. Ik regel alles wat technisch is. Je krijgt een stappenplan om me toegang te geven. Daarna kun jij je op je bedrijf concentreren en doe ik de rest.</div>
         </details>
 
         <details data-a class="faq-item">
           <summary>
-            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">4. How long before I see real results?</span>
+            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">4. <span data-en="How long before I see real results?">Hoe lang duurt het voor ik resultaat zie?</span></span>
             <div class="faq-plus">
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round">
                 <line x1="6" y1="0" x2="6" y2="12"/><line x1="0" y1="6" x2="12" y2="6"/>
               </svg>
             </div>
           </summary>
-          <div class="faq-body">Most clients see measurable movement in rankings within the first 3–4 weeks. Our goal is to hit the top 3 within 90 days — and that's backed by our guarantee: if we miss it, billing pauses until we do.</div>
+          <div class="faq-body" data-en="My goal is to reach the top 3 on Google Maps within 90 days. If I miss that target, billing pauses until I reach it.">Mijn doel is om je binnen 90 dagen in de top 3 van Google Maps te krijgen. Als dat niet lukt, pauzeer ik de facturatie tot je de top 3 bereikt.</div>
         </details>
 
         <details data-a class="faq-item">
           <summary>
-            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">5. How much of my time does this require each week?</span>
+            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">5. <span data-en="How much of my time does this require each week?">Hoeveel tijd kost dit me per week?</span></span>
             <div class="faq-plus">
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round">
                 <line x1="6" y1="0" x2="6" y2="12"/><line x1="0" y1="6" x2="12" y2="6"/>
               </svg>
             </div>
           </summary>
-          <div class="faq-body">Very little. After onboarding (which takes about 20 minutes), we run everything. You'll receive weekly reports so you stay informed, but there's no ongoing effort required from your side.</div>
+          <div class="faq-body" data-en="Very little. After onboarding, I handle everything. You’ll receive weekly reports so you stay informed.">Heel weinig. Na de opstart regel ik alles. Je ontvangt wekelijks een rapport zodat je op de hoogte blijft.</div>
         </details>
 
         <details data-a class="faq-item" style="border-bottom:none;">
           <summary>
-            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">6. What if I'm not satisfied with the results?</span>
+            <span style="font-size:14px;color:#f0ece4;font-weight:400;flex:1;padding-right:16px;">6. <span data-en="What if I’m not satisfied with the results?">Wat als ik niet tevreden ben met de resultaten?</span></span>
             <div class="faq-plus">
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round">
                 <line x1="6" y1="0" x2="6" y2="12"/><line x1="0" y1="6" x2="12" y2="6"/>
               </svg>
             </div>
           </summary>
-          <div class="faq-body">Our guarantee covers performance, not just effort. If you don't hit the top 3 within 90 days, we stop billing until you do. We only win when you win — that's how we built this business.</div>
+          <div class="faq-body" data-en="My guarantee covers performance, not just effort. If you don’t hit the top 3 on Google Maps within 90 days, I stop billing until you do.">Mijn garantie gaat over het resultaat. Sta je binnen 90 dagen niet in de top 3 van Google Maps, dan stop ik met factureren tot je die positie bereikt.</div>
         </details>
 
       </div>
@@ -681,30 +690,36 @@
   </section>
 
   <!-- ══════════ FOOTER ══════════ -->
-  <footer style="border-top:0.5px solid rgba(200,169,110,0.12);padding:48px 28px 32px;">
-    <div style="max-width:1080px;margin:0 auto;">
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:40px;flex-wrap:wrap;gap:32px;">
+  <footer style="border-top:0.5px solid rgba(200,169,110,0.12);">
+    <div class="footer-inner" style="max-width:1080px;margin:0 auto;padding:48px 28px 32px;">
+      <div class="footer-row" style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:40px;flex-wrap:wrap;gap:32px;">
         <div style="max-width:280px;">
           <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
-            <div style="position:relative;background:#2a2a2a;border-radius:8px;padding:7px 9px;display:flex;align-items:flex-end;gap:2.5px;height:30px;">
+            <div style="position:relative;background:#2a2a2a;border-radius:8px;padding:7px 9px;display:flex;align-items:flex-end;gap:2.5px;height:30px;flex-shrink:0;">
               <div style="background:#f0ece4;width:5px;height:8px;border-radius:1.5px;"></div>
               <div style="background:#f0ece4;width:5px;height:13px;border-radius:1.5px;"></div>
               <div style="background:#f0ece4;width:5px;height:19px;border-radius:1.5px;"></div>
             </div>
             <div style="font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:#f0ece4;letter-spacing:-0.3px;">Ata Marketing</div>
           </div>
-          <div style="font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#c8a96e;margin-bottom:8px;line-height:1.3;">Dominate Your<br>Local Market.</div>
-          <div style="font-size:11px;color:#555;">Built for local business owners who are done being invisible.</div>
+          <div style="font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#c8a96e;margin-bottom:8px;line-height:1.3;" data-en="Dominate Your&lt;br&gt;Local Market.">Domineer je<br>lokale markt.</div>
+          <div style="font-size:11px;color:#555;" data-en="Built for local business owners who are done being invisible.">Voor lokale ondernemers die niet langer onzichtbaar willen zijn.</div>
         </div>
         <div>
-          <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#555;margin-bottom:14px;">Legal</div>
-          <a href="terms.html" style="display:block;font-size:13px;color:#888;text-decoration:none;transition:color 0.15s;" onmouseover="this.style.color='#c8a96e'" onmouseout="this.style.color='#888'">Terms of Service</a>
+          <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#555;margin-bottom:14px;" data-en="Legal">Juridisch</div>
+          <a href="terms.html" style="display:block;font-size:13px;color:#888;text-decoration:none;margin-bottom:8px;transition:color 0.15s;" onmouseover="this.style.color='#c8a96e'" onmouseout="this.style.color='#888'" data-en="Terms of Service">Algemene voorwaarden</a>
         </div>
       </div>
       <div class="gold-divider" style="margin-bottom:20px;"></div>
-      <div style="font-size:10px;color:#3d3830;">© 2025 All rights reserved by Ata Marketing. Legal information upon request at ata.marketing@hotmail.com</div>
+      <div style="font-size:10px;color:#3d3830;" data-en="© 2026 All rights reserved by Ata Marketing. Legal information upon request at ata.marketing@hotmail.com">© 2026 Alle rechten voorbehouden aan Ata Marketing. Juridische informatie op aanvraag via ata.marketing@hotmail.com</div>
     </div>
   </footer>
+
+  <div id="lang-toggle" role="group" aria-label="Taal">
+    <button class="lang-btn active" data-language="nl" lang="nl" aria-label="Nederlands" aria-pressed="true">NL</button>
+    <button class="lang-btn" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+  </div>
+  <script src="site.js"></script>
 
   <script>
     // Radio button selection styling (fallback for older browsers without :has())
