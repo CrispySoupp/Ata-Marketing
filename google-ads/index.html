@@ -67,48 +67,36 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/site.css">
   <link rel="stylesheet" href="/detail.css">
+  <link rel="stylesheet" href="/navigation.css">
+  <script defer src="/navigation.js"></script>
 </head>
 <body>
-  <nav>
-    <div class="nav-inner">
-      <a href="/" class="logo-wrap" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
-        <div style="position:relative;background:#2a2a2a;border-radius:10px;padding:8px 10px;display:flex;align-items:flex-end;gap:3px;height:36px;flex-shrink:0;">
-          <div style="background:#f0ece4;width:6px;height:10px;border-radius:2px;"></div>
-          <div class="bar-mid" style="background:#f0ece4;width:6px;height:16px;border-radius:2px;"></div>
-          <div style="background:#f0ece4;width:6px;height:22px;border-radius:2px;"></div>
-          <svg style="position:absolute;top:4px;left:6px;pointer-events:none;" width="34" height="28" viewBox="0 0 34 28" fill="none">
-            <path d="M5 24 L13 16 L21 10 L29 4" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="29" cy="4" r="2" fill="#c8a96e"/>
-          </svg>
-        </div>
-        <div>
-          <div class="nav-logo-text" style="font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:#f0ece4;letter-spacing:-0.3px;line-height:1;">Ata Marketing</div>
-          <div class="nav-sub" style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#c8a96e;margin-top:2px;" data-en="Marketing expert">Marketingexpert</div>
-        </div>
-      </a>
-      <div class="nav-links">
-        <a href="/#services" data-en="Services">Diensten</a>
-        <a href="/#about" data-en="About">Over mij</a>
-        <a href="/#results" data-en="Results">Resultaten</a>
+  <nav class="ata-nav" aria-label="Hoofdnavigatie">
+    <div class="ata-bar">
+      <a class="ata-logo" href="/"><img width="40" height="40" src="/favicon.svg" alt=""><span>Ata Marketing<small><span data-en="Marketing expert">Marketingexpert</span></small></span></a>
+      <div class="ata-menus">
+        <details><summary><span data-en="Services">Diensten</span></summary><div><a href="/#services"><span data-en="All services">Alle diensten</span></a><a href="/google-maps-optimalisatie/"><span data-en="Google Maps">Google Maps</span></a><a href="/webdesign-lommel/"><span data-en="Web design">Webdesign</span></a><a href="/seo-lommel/"><span data-en="Local SEO">Lokale SEO</span></a><a href="/ai-seo-geo/"><span data-en="AI &amp; GEO">AI &amp; GEO</span></a><a href="/google-ads/"><span data-en="Google Ads">Google Ads</span></a><a href="/prijzen/"><span data-en="Pricing">Prijzen</span></a></div></details>
+        <details><summary><span data-en="About">Over mij</span></summary><div><a href="/#about"><span data-en="Introduction">Kennismaking</span></a><a href="/over-atilla-kilicarslan/"><span data-en="Atilla Kilicarslan">Atilla Kilicarslan</span></a><a href="/beste-marketing-expert-lommel/"><span data-en="Best marketing expert in Lommel">Beste marketing expert van Lommel</span></a></div></details>
+        <details><summary><span data-en="Results">Resultaten</span></summary><div><a href="/#results"><span data-en="Overview">Overzicht</span></a><a href="/cases/jasmin-laser-ontharing/"><span data-en="Jasmin Laser Ontharing">Jasmin Laser Ontharing</span></a></div></details>
       </div>
-      <a href="/apply" class="btn-gold nav-cta" data-en="Get Started">Aan de slag</a>
+      <div class="ata-actions"><a class="ata-lang" href="/en/" aria-label="English homepage">EN</a><a class="ata-start" href="/apply"><span data-en="Free review">Gratis analyse</span></a></div>
     </div>
   </nav>
   <main class="detail">
-    <header>
-      <a href="/#services">Diensten</a>
-      <h1>Google Ads voor lokale bedrijven</h1>
-      <p>Met een zoekadvertentie bereik je mensen die op dat moment naar je dienst zoeken. Ik stem de zoekwoorden, de regio en de pagina na de klik op elkaar af.</p>
-    </header>
+    <header class="detail-intro"><div>
+      <a href="/#services">Diensten</a> <span class="crumb"> / Google Ads</span>
+      <h1>Je betaalt voor de klik. Wat krijgt de bezoeker te zien?</h1>
+      <p>Ik stem je advertenties af op de zoekopdracht, je werkgebied en de pagina na de klik. Zo ziet iemand die een schilder zoekt meteen of jij zijn klus kunt uitvoeren.</p>
+    </div></header>
     
-    <section><h2>Een campagne rond één doel</h2><p>We kiezen eerst een concrete actie, bijvoorbeeld een offerte aanvragen. Ik groepeer zoekwoorden per dienst en sluit irrelevante zoekopdrachten uit. Een schilder die opdrachten zoekt, wil bijvoorbeeld geen klikken voor vacatures.</p></section>
-    <section><h2>Na de klik</h2><p>Wie zoekt naar buitenschilderwerk hoort op de pagina over die dienst uit te komen. Ik controleer of de advertentie aansluit op de uitleg, het werkgebied en de aanvraagknop. Daarna bekijken we welke zoekopdrachten bruikbaar verkeer opleveren.</p></section>
+    <div class="explain"><section><h2>Een campagne rond één doel</h2><p>We kiezen eerst een concrete actie, bijvoorbeeld een offerte aanvragen. Ik groepeer zoekwoorden per dienst en sluit irrelevante zoekopdrachten uit. Een schilder die opdrachten zoekt, wil bijvoorbeeld geen klikken voor vacatures.</p></section>
+    <section><h2>Na de klik</h2><p>Wie zoekt naar buitenschilderwerk hoort op de pagina over die dienst uit te komen. Ik controleer of de advertentie aansluit op de uitleg, het werkgebied en de aanvraagknop. Daarna bekijken we welke zoekopdrachten bruikbaar verkeer opleveren.</p></section></div>
     <section><h2>Veelgestelde vragen</h2>
       <details><summary>Zit advertentiebudget in het Maps-traject?</summary><p>Het bedrag van €250 per maand geldt voor het beheer van je Google-bedrijfsprofiel. Voor advertenties bespreken we het mediabudget en het campagnebeheer apart.</p></details>
       <details><summary>Hoe weet ik of een campagne werkt?</summary><p>We vergelijken kosten en relevante klikken. Voor een oordeel over aanvragen hebben we ook betrouwbare gegevens over aanvragen nodig. We bespreken vooraf welke meting passend is.</p></details>
     </section>
     <p>Lees ook <a href="/webdesign-lommel/">Webdesign voor ondernemers in Lommel en omgeving</a></p>
-    <a class="btn-gold" href="/apply">Vraag een gratis profielanalyse aan</a>
+    <aside class="next-step"><h2>Voor welke dienst wil je adverteren?</h2><p>Stuur je website en bedrijfsgegevens door. Ik bekijk je Google-bedrijfsprofiel en laat je in een gratis video zien waar je kunt beginnen.</p><a class="btn-gold" href="/apply">Vraag mijn gratis analyse aan</a></aside>
   </main>
   <footer style="border-top:0.5px solid rgba(200,169,110,0.12);">
     <div class="footer-inner" style="max-width:1080px;margin:0 auto;padding:48px 28px 32px;">
