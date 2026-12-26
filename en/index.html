@@ -279,6 +279,26 @@
   </style>
   <link rel="stylesheet" href="/navigation.css">
   <script defer src="/navigation.js"></script>
+  <style>
+    #hulp {scroll-margin-top:125px}
+    .tips .help-card {position:relative;text-align:center;padding:56px 18px 34px;border:1px solid #493e2e;border-radius:20px;background:#221f1a}
+    .help-card>img {position:absolute;top:-23px;left:50%;transform:translateX(-50%);border-radius:11px;box-shadow:0 0 0 5px #1a1814}
+    .help-card h2 {margin:20px auto;font:500 clamp(32px,5vw,52px)/1.08 'DM Sans',sans-serif;letter-spacing:-.045em;text-wrap:balance}
+    .help-card h2 em {display:block;color:#dbb978;font:italic 400 1.06em/1.15 'Playfair Display',serif;letter-spacing:-.035em}
+    .help-card>p {max-width:415px;margin:0 auto;text-wrap:balance}
+    .help-card ul {display:inline-grid;text-align:left;gap:7px;list-style:none;padding:0;margin:23px auto;font-size:15px;line-height:1.55}
+    .help-card li {display:flex;gap:12px}
+    .help-card li::before {content:'✓';color:#d5b474}
+    .help-card .help-primary {display:inline-block;background:#c8a96e;color:#1a1814;padding:16px 27px;margin:24px auto 16px;border-radius:99px;font:600 15px/1.4 'DM Sans',sans-serif}
+    .help-card .help-primary:hover {background:#e2c48e}
+    .help-card summary {cursor:pointer;color:#d4c6b0;font-size:13px;padding:8px;list-style:none}
+    .help-card summary::-webkit-details-marker {display:none}
+    .help-card summary::after {content:' +';color:#d5b474}
+    .help-card details[open] summary::after {content:' −'}
+    .help-card .email-form-col {min-width:0!important;margin:16px auto 0}
+    .help-card :focus-visible {outline:2px solid #edcd93;outline-offset:4px}
+    @media(max-width:480px){.help-card .help-primary{padding:14px 18px;font-size:14px}.help-card ul,.help-card>p{font-size:14px}}
+  </style>
 </head>
 <body>
 
@@ -409,13 +429,22 @@
     <details><summary>Do I need technical skills?</summary><p>No. I’ll explain how to grant access to your profile and discuss the changes you need.</p></details>
     <a href="/prijzen/">Pricing and approach (Dutch)</a>
   </section>
-  <section class="home-block tips">
-    <div class="card-surface compact">
-      <div>
-        <h2>3 free tips for Google Maps</h2>
-        <p>I’ll email you three changes you can make to your business profile today.</p>
-      </div>
-      <div class="email-form-col" style="flex:1;min-width:280px;max-width:380px;">
+  <section class="home-block tips" id="hulp" aria-labelledby="help-title">
+    <div class="help-card">
+      <img src="/favicon.svg" width="46" height="46" alt="">
+      <span class="sec-label">Personal support</span>
+      <h2 id="help-title">Want me to take care <em>of this for you?</em></h2>
+      <p>I’ll look at how people find you locally and help you decide what to tackle first.</p>
+      <ul>
+        <li>Optimise your Google Business Profile</li>
+        <li>Fix technical issues on your website</li>
+        <li>Build your local reputation with reviews</li>
+      </ul>
+      <p>Start with a free video review of your Google profile. I’ll show you what I’d change first.</p>
+      <a class="help-primary" href="/apply">Get my free profile review</a>
+      <details>
+        <summary>Prefer to do it yourself? Get 3 free tips</summary>
+        <div class="email-form-col" style="flex:1;min-width:280px;max-width:380px;">
         <div id="hero-success" style="display:none;font-size:14px;color:#f0ece4;line-height:1.7;padding:16px 0;">Thank you. I received your request and will contact you soon.</div>
         <form id="hero-form" method="post" action="https://formsubmit.co/ata.marketing@hotmail.com" style="display:flex;flex-direction:column;gap:10px;">
           <input class="email-input" type="email" name="email" data-placeholder-en="name@business.com" placeholder="name@business.com" aria-label="Email" autocomplete="email" required>
@@ -424,6 +453,7 @@
           <p style="font-size:12px;color:#aaa399;">No spam. Unsubscribe any time.</p>
         </form>
       </div>
+      </details>
     </div>
   </section>
 
