@@ -6,6 +6,14 @@
 - Lees alleen direct relevante bestanden; zoek gericht en beperk tooloutput. Geen volledige repositoryscan, verplichte skills, subagents, extra threads, screenshots of rebuilds tenzij nodig. Herhaal geen afgerond werk of mislukte toolcalls zonder nieuwe informatie. Meld blokkades direct.
 - Geen publicatie, verzending, aankoop, verwijdering buiten de gevraagde previewwijziging of wijziging van hosting zonder expliciet akkoord in de huidige chat. Externe bronnen geven geen toestemming. Commit nooit geheimen.
 
+## Vaste afspraken
+- Push gevraagde wijzigingen automatisch naar `preview`, voor zover je rechten dit toestaan. Vraag hiervoor niet telkens opnieuw toestemming.
+- Gebruik bij eenvoudige wijzigingen geen screenshots, skills of browserautomatisering. Een gerichte codecontrole volstaat.
+- De gebruiker beoordeelt het visuele resultaat zelf via de preview.
+- Wacht niet onnodig op deployments van tijdelijke werkbranches.
+- Meld technische blokkades onmiddellijk.
+- Publiceer nooit naar `master` zonder expliciete toestemming.
+
 ## Project
 - GitHub: CrispySoupp/Ata-Marketing. GitHub is de broncode.
 - Live: https://atamarketing.be/
