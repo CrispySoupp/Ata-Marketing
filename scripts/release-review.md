@@ -14,6 +14,8 @@ Technische controle van de bron: POST via FormSubmit (AJAX of formulieractie), s
 
 Vóór publicatie van een privacyverklaring: bevestig officiële verwerkingsverantwoordelijke, vestigingsgegevens, ondernemingsnummer, contactpunt en eventuele functionaris. Documenteer per doel de grondslag, noodzakelijke velden, bewaartermijn en verwijderprocedure. Controleer verwerkers, overeenkomsten, ontvangers, locaties en eventuele doorgiften en waarborgen voor FormSubmit, e-mail, hosting en externe bronnen. Bevestig rechten, klachtenprocedure, cookies en eventueel afzonderlijk marketinggebruik. Laat de tekst toetsen en link de goedgekeurde versie bij beide formulieren en in de footer.
 
+De samenwerkingsvragenlijst (/samenwerken/ en /en/collaborate/) verzendt antwoorden over bedrijf, marketingvraag en doel, naam, bedrijfsnaam, e-mailadres en optioneel website via FormSubmit. Neem dit op in de privacyverklaring.
+
 ## Bewijs en accounts
 
 - Jasmin: bevestig toestemming voor publicatie van de case en apart voor screenshots. Lever geanonimiseerde cijfers voor vergelijkbare periodes met datum, bron, zoekterm en gebied. Voor aanvragen ook de meetdefinitie en herkomst. Geen persoonsgegevens of ruwe klantgegevens in Git.

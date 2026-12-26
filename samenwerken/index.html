@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samenwerking aanvragen | ATA Marketing</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/collaborate.css">
+  <script defer src="/collaborate.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="/"><img width="36" height="36" src="/favicon.svg" alt="">Ata Marketing</a>
+    <a class="lang" href="/en/collaborate/" aria-label="English version">EN</a>
+  </header>
+  <main>
+    <section id="intro">
+      <h1>Laten we ontdekken of we bij elkaar passen.</h1>
+      <p>Korte vragenlijst · ongeveer 2 minuten.</p>
+      <button type="button" id="start" class="primary">Start</button>
+      <noscript><p>Deze vragenlijst werkt met JavaScript. Mail me gerust op <a href="mailto:ata.marketing@hotmail.com">ata.marketing@hotmail.com</a>.</p></noscript>
+    </section>
+    <form id="questions" novalidate hidden>
+      <div class="progress" role="progressbar" aria-label="Voortgang" aria-valuemin="1" aria-valuemax="7"><span></span></div>
+      <p class="count" aria-live="polite" data-template="Vraag {n} van {total}"></p>
+      <input type="hidden" name="_subject" value="Nieuwe samenwerkingsaanvraag — ATA Marketing">
+      <input type="hidden" name="_template" value="table">
+      <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <fieldset class="step" data-step="1" hidden>
+          <label for="q1">Wat doet jouw bedrijf en wie zijn jouw klanten?</label>
+          <textarea id="q1" name="Bedrijf en klanten" rows="5" maxlength="2000" required></textarea>
+        </fieldset>
+        <fieldset class="step" data-step="2" hidden>
+          <label for="q2">Waar heb je momenteel hulp bij nodig op het gebied van marketing?</label>
+          <textarea id="q2" name="Hulp nodig bij" rows="5" maxlength="2000" required></textarea>
+        </fieldset>
+        <fieldset class="step" data-step="3" hidden>
+          <label for="q3">Wat is je belangrijkste doel voor de komende maanden?</label>
+          <textarea id="q3" name="Belangrijkste doel" rows="5" maxlength="2000" required></textarea>
+        </fieldset>
+        <fieldset class="step" data-step="4" hidden>
+          <label for="q4">Wat is je naam?</label>
+          <input id="q4" name="Naam" type="text" autocomplete="name" maxlength="100" required>
+        </fieldset>
+        <fieldset class="step" data-step="5" hidden>
+          <label for="q5">Hoe heet je bedrijf?</label>
+          <input id="q5" name="Bedrijfsnaam" type="text" autocomplete="organization" maxlength="150" required>
+        </fieldset>
+        <fieldset class="step" data-step="6" hidden>
+          <label for="q6">Wat is je e-mailadres?</label>
+          <input id="q6" name="email" type="email" autocomplete="email" maxlength="254" required>
+        </fieldset>
+        <fieldset class="step" data-step="7" hidden>
+          <label for="q7">Wat is je website? <span class="optional">(optioneel)</span></label>
+          <input id="q7" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="200" pattern="\s*(https?://)?[^\s.]+(\.[^\s.]+)+\S*\s*">
+          <p class="privacy">Je antwoorden worden via FormSubmit per e-mail naar ata.marketing@hotmail.com gestuurd. Ik gebruik ze om je aanvraag te beoordelen en contact met je op te nemen.</p>
+        </fieldset>
+      <p class="error" id="invalid" role="alert" hidden data-required="Vul dit veld in om verder te gaan." data-email="Vul een geldig e-mailadres in." data-website="Vul een geldig webadres in of laat dit veld leeg."></p>
+      <p class="error" id="failed" role="alert" hidden>Je aanvraag kon niet worden verzonden. Probeer het opnieuw of mail me op <a href="mailto:ata.marketing@hotmail.com">ata.marketing@hotmail.com</a>.</p>
+      <div class="controls">
+        <button type="button" id="back">← Terug</button>
+        <button type="submit" id="next" class="primary" data-next="Volgende" data-send="Aanvraag versturen" data-busy="Versturen…"></button>
+      </div>
+    </form>
+    <section id="done" role="status" tabindex="-1" hidden>
+      <h2>Bedankt, je aanvraag is verzonden.</h2>
+      <p>Ik bekijk je antwoorden en neem contact met je op.</p>
+      <a class="primary" href="/">Terug naar de website</a>
+    </section>
+  </main>
+</body>
+</html>

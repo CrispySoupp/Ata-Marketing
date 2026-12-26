@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a collaboration | ATA Marketing</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/collaborate.css">
+  <script defer src="/collaborate.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="/en/"><img width="36" height="36" src="/favicon.svg" alt="">Ata Marketing</a>
+    <a class="lang" href="/samenwerken/" aria-label="Nederlandse versie">NL</a>
+  </header>
+  <main>
+    <section id="intro">
+      <h1>Let’s find out whether we’re a good fit.</h1>
+      <p>A short questionnaire · about 2 minutes.</p>
+      <button type="button" id="start" class="primary">Start</button>
+      <noscript><p>This questionnaire needs JavaScript. Feel free to email me at <a href="mailto:ata.marketing@hotmail.com">ata.marketing@hotmail.com</a>.</p></noscript>
+    </section>
+    <form id="questions" novalidate hidden>
+      <div class="progress" role="progressbar" aria-label="Progress" aria-valuemin="1" aria-valuemax="7"><span></span></div>
+      <p class="count" aria-live="polite" data-template="Question {n} of {total}"></p>
+      <input type="hidden" name="_subject" value="New collaboration request (EN) — ATA Marketing">
+      <input type="hidden" name="_template" value="table">
+      <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <fieldset class="step" data-step="1" hidden>
+          <label for="q1">What does your business do, and who are your customers?</label>
+          <textarea id="q1" name="Business and customers" rows="5" maxlength="2000" required></textarea>
+        </fieldset>
+        <fieldset class="step" data-step="2" hidden>
+          <label for="q2">What marketing help do you need right now?</label>
+          <textarea id="q2" name="Needs help with" rows="5" maxlength="2000" required></textarea>
+        </fieldset>
+        <fieldset class="step" data-step="3" hidden>
+          <label for="q3">What is your main goal for the coming months?</label>
+          <textarea id="q3" name="Main goal" rows="5" maxlength="2000" required></textarea>
+        </fieldset>
+        <fieldset class="step" data-step="4" hidden>
+          <label for="q4">What is your name?</label>
+          <input id="q4" name="Name" type="text" autocomplete="name" maxlength="100" required>
+        </fieldset>
+        <fieldset class="step" data-step="5" hidden>
+          <label for="q5">What is your business called?</label>
+          <input id="q5" name="Business name" type="text" autocomplete="organization" maxlength="150" required>
+        </fieldset>
+        <fieldset class="step" data-step="6" hidden>
+          <label for="q6">What is your email address?</label>
+          <input id="q6" name="email" type="email" autocomplete="email" maxlength="254" required>
+        </fieldset>
+        <fieldset class="step" data-step="7" hidden>
+          <label for="q7">What is your website? <span class="optional">(optional)</span></label>
+          <input id="q7" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="200" pattern="\s*(https?://)?[^\s.]+(\.[^\s.]+)+\S*\s*">
+          <p class="privacy">Your answers are emailed to ata.marketing@hotmail.com via FormSubmit. I use them to review your request and get in touch with you.</p>
+        </fieldset>
+      <p class="error" id="invalid" role="alert" hidden data-required="Please fill in this field to continue." data-email="Please enter a valid email address." data-website="Enter a valid web address or leave this empty."></p>
+      <p class="error" id="failed" role="alert" hidden>Your request could not be sent. Please try again or email me at <a href="mailto:ata.marketing@hotmail.com">ata.marketing@hotmail.com</a>.</p>
+      <div class="controls">
+        <button type="button" id="back">← Back</button>
+        <button type="submit" id="next" class="primary" data-next="Next" data-send="Send request" data-busy="Sending…"></button>
+      </div>
+    </form>
+    <section id="done" role="status" tabindex="-1" hidden>
+      <h2>Thank you, your request has been sent.</h2>
+      <p>I’ll read your answers and get in touch.</p>
+      <a class="primary" href="/en/">Back to the website</a>
+    </section>
+  </main>
+</body>
+</html>
