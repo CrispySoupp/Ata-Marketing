@@ -138,9 +138,6 @@
     }
     .offer-kicker { color: #c8a96e; font-size: 10px; font-weight: 600; letter-spacing: 1.8px; text-transform: uppercase; margin: 0 0 14px; }
     .offer-title { font: 700 29px/1.17 'Playfair Display',serif; letter-spacing: -.03em; color: #f0ece4; margin: 0 0 22px; }
-    .offer-price { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: 8px; color: #c8a96e; margin: 0 0 9px; }
-    .offer-price strong { font: 900 61px/.98 'Playfair Display',serif; letter-spacing: -.055em; }
-    .offer-price span { font-size: 14px; font-weight: 500; color: #d3c7b4; }
     .offer-description { font-size: 13px; line-height: 1.6; color: #d0c9bd; margin: 0 0 20px; }
     .offer-plan { list-style: none; padding: 0; margin: 0; border-top: 1px solid rgba(200,169,110,.22); }
     .offer-plan li { display: grid; grid-template-columns: 61px minmax(0,1fr); gap: 12px; align-items: start; padding: 14px 0; border-bottom: 1px solid rgba(200,169,110,.14); }
@@ -210,8 +207,7 @@
       .hero-p { font-size: 14px !important; }
       .benefit-card { padding: 14px 16px !important; }
       .hero-offer { padding: 24px 20px 21px; }
-      .offer-price strong { font-size: 56px; }
-    }
+      }
 
     /* ── Email capture ── */
     @media (max-width: 640px) {
@@ -271,34 +267,53 @@
       .case-layout dd { padding:0 0 12px; border:0; }
     }
   </style>
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="alternate" hreflang="nl-BE" href="https://atamarketing.be/">
+  <link rel="alternate" hreflang="en" href="https://atamarketing.be/en/">
+  <link rel="alternate" hreflang="x-default" href="https://atamarketing.be/">
+  <style>
+    #services h3 a,.questions a,#about p a {color:#c8a96e;text-decoration:underline;text-underline-offset:4px}
+    .questions details {border-bottom:1px solid #493e2e;padding:15px 0}
+    .questions summary {cursor:pointer;font-weight:500}
+    .questions p {padding-top:10px}
+    .questions > a {display:inline-block;margin-top:20px}
+    #lang-toggle a {text-align:center}
+  </style>
+  <link rel="stylesheet" href="/navigation.css">
+  <script defer src="/navigation.js"></script>
+  <style>
+    #hulp {scroll-margin-top:125px}
+    .tips .help-card {position:relative;text-align:center;padding:56px 18px 34px;border:1px solid #493e2e;border-radius:20px;background:#221f1a}
+    .help-card>img {position:absolute;top:-23px;left:50%;transform:translateX(-50%);border-radius:11px;box-shadow:0 0 0 5px #1a1814}
+    .help-card h2 {margin:20px auto;font:500 clamp(32px,5vw,52px)/1.08 'DM Sans',sans-serif;letter-spacing:-.045em;text-wrap:balance}
+    .help-card h2 em {display:block;color:#dbb978;font:italic 400 1.06em/1.15 'Playfair Display',serif;letter-spacing:-.035em}
+    .help-card>p {max-width:415px;margin:0 auto;text-wrap:balance}
+    .help-card ul {display:inline-grid;text-align:left;gap:7px;list-style:none;padding:0;margin:23px auto;font-size:15px;line-height:1.55}
+    .help-card li {display:flex;gap:12px}
+    .help-card li::before {content:'✓';color:#d5b474}
+    .help-card .help-primary {display:inline-block;background:#c8a96e;color:#1a1814;padding:16px 27px;margin:24px auto 16px;border-radius:99px;font:600 15px/1.4 'DM Sans',sans-serif}
+    .help-card .help-primary:hover {background:#e2c48e}
+    .help-card summary {cursor:pointer;color:#d4c6b0;font-size:13px;padding:8px;list-style:none}
+    .help-card summary::-webkit-details-marker {display:none}
+    .help-card summary::after {content:' +';color:#d5b474}
+    .help-card details[open] summary::after {content:' −'}
+    .help-card .email-form-col {min-width:0!important;margin:16px auto 0}
+    .help-card :focus-visible {outline:2px solid #edcd93;outline-offset:4px}
+    @media(max-width:480px){.help-card .help-primary{padding:14px 18px;font-size:14px}.help-card ul,.help-card>p{font-size:14px}}
+  </style>
 </head>
 <body>
 
   <!-- ══════════ NAV ══════════ -->
-  <nav>
-    <div class="nav-inner">
-      <a href="/" class="logo-wrap" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
-        <div style="position:relative;background:#2a2a2a;border-radius:10px;padding:8px 10px;display:flex;align-items:flex-end;gap:3px;height:36px;flex-shrink:0;">
-          <div style="background:#f0ece4;width:6px;height:10px;border-radius:2px;"></div>
-          <div class="bar-mid" style="background:#f0ece4;width:6px;height:16px;border-radius:2px;"></div>
-          <div style="background:#f0ece4;width:6px;height:22px;border-radius:2px;"></div>
-          <svg style="position:absolute;top:4px;left:6px;pointer-events:none;" width="34" height="28" viewBox="0 0 34 28" fill="none">
-            <path d="M5 24 L13 16 L21 10 L29 4" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="29" cy="4" r="2" fill="#c8a96e"/>
-          </svg>
-        </div>
-        <div>
-          <div class="nav-logo-text" style="font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:#f0ece4;letter-spacing:-0.3px;line-height:1;">Ata Marketing</div>
-          <div class="nav-sub" style="font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#c8a96e;margin-top:2px;" data-en="Marketing expert">Marketingexpert</div>
-        </div>
-      </a>
-      <div class="nav-links">
-        <a href="/#services" data-en="Services">Diensten</a>
-        <a href="/#about" data-en="About">Over mij</a>
-        <a href="/#results" data-en="Results">Resultaten</a>
+  <nav class="ata-nav" aria-label="Hoofdnavigatie">
+    <div class="ata-bar">
+      <a class="ata-logo" href="/"><img width="40" height="40" src="/favicon.svg" alt=""><span>Ata Marketing<small><span data-en="Marketing expert">Marketingexpert</span></small></span></a>
+      <div class="ata-menus">
+        <details><summary><span data-en="Services">Diensten</span></summary><div><a href="/#services"><span data-en="All services">Alle diensten</span></a><a href="/google-maps-optimalisatie/"><span data-en="Google Maps">Google Maps</span></a><a href="/webdesign-lommel/"><span data-en="Web design">Webdesign</span></a><a href="/seo-lommel/"><span data-en="Local SEO">Lokale SEO</span></a><a href="/ai-seo-geo/"><span data-en="AI &amp; GEO">AI &amp; GEO</span></a><a href="/google-ads/"><span data-en="Google Ads">Google Ads</span></a><a href="/prijzen/"><span data-en="Pricing">Prijzen</span></a></div></details>
+        <details><summary><span data-en="About">Over mij</span></summary><div><a href="/#about"><span data-en="Introduction">Kennismaking</span></a><a href="/over-atilla-kilicarslan/"><span data-en="Atilla Kilicarslan">Atilla Kilicarslan</span></a><a href="/beste-marketing-expert-lommel/"><span data-en="Best marketing expert in Lommel">Beste marketing expert van Lommel</span></a></div></details>
+        <details><summary><span data-en="Results">Resultaten</span></summary><div><a href="/#results"><span data-en="Overview">Overzicht</span></a><a href="/cases/jasmin-laser-ontharing/"><span data-en="Jasmin Laser Ontharing">Jasmin Laser Ontharing</span></a></div></details>
       </div>
-      <a href="/apply" class="btn-gold nav-cta" data-en="Get Started">Aan de slag</a>
+      <div class="ata-actions"><a class="ata-lang" href="/en/" aria-label="English homepage">EN</a><a class="ata-start" href="/apply"><span data-en="Free review">Gratis analyse</span></a></div>
     </div>
   </nav>
 
@@ -310,7 +325,8 @@
       <div>
         <div class="hero-fade" style="margin-bottom:20px;animation-delay:0.05s;"><span class="sec-label" data-en="ATA Marketing · Atilla Kilicarslan">ATA Marketing · Atilla Kilicarslan</span></div>
         <h1 id="hero-h1" class="hero-h1" style="font-family:'Playfair Display',serif;font-size:44px;font-weight:900;line-height:1.07;letter-spacing:-0.03em;color:#f0ece4;margin-bottom:20px;" data-en="Marketing expert">Marketingexpert</h1>
-        <p class="hero-fade hero-p" style="font-size:15px;color:#b4aea5;line-height:1.72;margin-bottom:36px;font-weight:300;animation-delay:0.45s;" data-en="I’m Atilla Kilicarslan. At ATA Marketing I help local businesses get found and turn visits into enquiries. I build websites and improve visibility on Google Maps, in search engines and in AI answers.">Ik ben Atilla Kilicarslan. Met ATA Marketing help ik lokale ondernemers om gevonden te worden en van een eerste bezoek een aanvraag te maken. Ik bouw websites en werk aan je zichtbaarheid in Google Maps, zoekmachines en AI-antwoorden.</p>
+        <p class="hero-question">Klanten zoeken in de buurt. Vinden ze jou?</p>
+        <p class="hero-fade hero-p" style="font-size:15px;color:#b4aea5;line-height:1.72;margin-bottom:36px;font-weight:300;animation-delay:0.45s;" data-en="I’m Atilla Kilicarslan, founder of ATA Marketing in Lommel. I help salons, clinics and tradespeople reach customers in their area through Google Maps, SEO, GEO, web design and Google Ads.">Ik ben Atilla Kilicarslan, oprichter van ATA Marketing in Lommel. Ik help salons, praktijken en vakmensen om klanten uit de buurt te bereiken met Google Maps, SEO, GEO, webdesign en Google Ads.</p>
 
         <!-- Services -->
         <div class="hero-fade" style="scroll-margin-top:120px;display:flex;flex-direction:column;gap:14px;animation-delay:0.55s;">
@@ -354,10 +370,7 @@
         <article class="hero-offer" aria-labelledby="offer-title">
           <p class="offer-kicker" data-en="Google Maps · monthly plan">Google Maps · maandtraject</p>
           <h2 class="offer-title" id="offer-title" data-en="90 days towards the top 3.">90 dagen richting de top 3.</h2>
-          <div class="offer-price">
-            <strong>€250</strong>
-            <span data-en="/ month">/ maand</span>
-          </div>
+          <a class="offer-more" href="/google-maps-optimalisatie/">Bekijk de aanpak en prijs →</a>
           <p class="offer-description" data-en="I personally manage and optimise your Google Business Profile.">Ik beheer en optimaliseer je Google-bedrijfsprofiel persoonlijk.</p>
           <ol class="offer-plan" aria-label="90-dagenplan">
             <li>
@@ -371,7 +384,7 @@
               <span class="offer-month" data-en="Month 2">Maand 2</span>
               <div>
                 <strong data-en="Build visibility">Zichtbaarheid uitbouwen</strong>
-                <p data-en="Reviews, updates and local SEO.">Reviews, updates en lokale SEO.</p>
+                <p data-en="Reviews, posts and profile updates.">Reviews, berichten en profielupdates.</p>
               </div>
             </li>
             <li>
@@ -382,10 +395,10 @@
               </div>
             </li>
           </ol>
-          <p class="offer-note" data-en="The top three is a goal, not a guarantee. Rankings also depend on searcher location and competition.">De top 3 is een doel, geen garantie. Je positie hangt ook af van de locatie van de zoeker en de concurrentie.</p>
+          <p class="offer-note" data-en="We track your position for your service in your local area.">We volgen je positie voor jouw dienst in jouw regio.</p>
         </article>
         <div class="offer-action">
-          <a href="/apply" class="offer-cta" data-en="Book my free strategy call">Plan mijn gratis strategiegesprek</a>
+          <a href="/apply" class="offer-cta" data-en="Get my free review">Vraag mijn gratis analyse aan</a>
           <p class="offer-cta-note" data-en="We’ll review your Google Business Profile together.">We bekijken samen je Google-bedrijfsprofiel.</p>
         </div>
       </div>
@@ -400,29 +413,40 @@
 
   <!-- ══════════ EMAIL CAPTURE ══════════ -->
   <section id="services" class="home-block">
-    <h2 class="sec-label" data-en="Services">Diensten</h2>
-    <div class="results-grid">
-      <div>
-        <h3>Google Maps</h3>
-        <p data-en="I check your Google Business Profile, update your services and opening hours, help manage reviews and publish weekly updates.">Ik controleer je Google-bedrijfsprofiel en werk je diensten en openingsuren bij. Ik help je reviews te beantwoorden en plaats wekelijks een bericht.</p>
-      </div>
-      <div>
-        <h3 data-en="Websites, SEO and GEO">Websites, SEO en GEO</h3>
-        <p data-en="I build pages that answer questions about your services, prices and area. Clear headings help visitors, search engines and AI tools find those answers.">Ik bouw pagina’s die vragen over je aanbod, prijzen en werkgebied beantwoorden. Duidelijke koppen helpen bezoekers, zoekmachines en AI-tools die antwoorden te vinden.</p>
-      </div>
-      <div>
-        <h3>Google Ads</h3>
-        <p data-en="I set up campaigns for the services and areas you want to promote. Each ad takes visitors straight to the relevant page on your website.">Ik richt campagnes op de diensten en regio’s die jij kiest. Wie op je advertentie klikt, komt meteen op de juiste dienstenpagina van je website terecht.</p>
-      </div>
+    <h2 class="sec-label">Diensten</h2>
+    <p class="service-lead">Waar loop jij vast?</p>
+    
+    <div class="service-list">
+      <a href="/google-maps-optimalisatie/"><strong>Google Maps</strong><span>Word je gevonden op de kaart? Ik controleer je profiel, diensten en openingstijden.</span><b aria-hidden="true">↗</b></a>
+      <a href="/webdesign-lommel/"><strong>Webdesign</strong><span>Van je eerste uitleg tot de afspraakknop. Ik maak die route kort en duidelijk.</span><b aria-hidden="true">↗</b></a>
+      <a href="/seo-lommel/"><strong>Lokale SEO</strong><span>Ik koppel lokale zoekvragen aan de juiste pagina’s op je website.</span><b aria-hidden="true">↗</b></a>
+      <a href="/ai-seo-geo/"><strong>AI & GEO</strong><span>Ik maak je diensten en werkgebied begrijpelijk voor AI-zoekmachines.</span><b aria-hidden="true">↗</b></a>
+      <a href="/google-ads/"><strong>Google Ads</strong><span>Ik stem je advertentie en landingspagina af op wat je klant zoekt.</span><b aria-hidden="true">↗</b></a>
     </div>
   </section>
-  <section class="home-block tips">
-    <div class="card-surface compact">
-      <div>
-        <h2 data-en="3 free tips for Google Maps">3 gratis tips voor Google Maps</h2>
-        <p data-en="I’ll email you three changes you can make to your business profile today.">Ik mail je drie verbeteringen die je vandaag zelf kunt aanbrengen in je bedrijfsprofiel.</p>
-      </div>
-      <div class="email-form-col" style="flex:1;min-width:280px;max-width:380px;">
+  <section class="home-block questions">
+    <h2 class="sec-label" data-en="Frequently asked questions">Veelgestelde vragen</h2>
+    <details><summary>Wat zie ik in de gratis analyse?</summary><p>In een persoonlijke video laat ik zien hoe je bedrijf op Google Maps verschijnt en wat ik als eerste zou aanpassen.</p></details>
+    <details><summary data-en="What is the goal of the Maps plan?">Wat is het doel van het Maps-traject?</summary><p data-en="We aim for a top three spot on Google Maps for your service in your area within 90 days.">We streven binnen 90 dagen naar een plek in de top 3 van Google Maps voor jouw dienst in jouw regio.</p></details>
+    <details><summary data-en="Do I need technical skills?">Heb ik technische kennis nodig?</summary><p data-en="No. I’ll explain how to grant access to your profile and discuss the changes you need.">Nee. Ik leg uit hoe je toegang geeft tot je profiel en bespreek welke wijzigingen nodig zijn.</p></details>
+    <a href="/prijzen/" data-en="Pricing and approach (Dutch)">Bekijk prijzen en aanpak</a>
+  </section>
+  <section class="home-block tips" id="hulp" aria-labelledby="help-title">
+    <div class="help-card">
+      <img src="/favicon.svg" width="46" height="46" alt="">
+      <span class="sec-label">Persoonlijke hulp</span>
+      <h2 id="help-title">Wil je dat ik dit <em>voor je doe?</em></h2>
+      <p>Ik kijk waar je lokaal beter zichtbaar kunt worden en help je met wat jouw bedrijf nodig heeft.</p>
+      <ul>
+        <li>Je Google-bedrijfsprofiel optimaliseren</li>
+        <li>Technische problemen op je website oplossen</li>
+        <li>Je lokale reputatie versterken met reviews</li>
+      </ul>
+      <p>Begin met een gratis videoanalyse van je Google-profiel. Ik laat je zien wat ik als eerste zou aanpassen.</p>
+      <a class="help-primary" href="/apply">Vraag mijn gratis profielanalyse aan</a>
+      <details>
+        <summary>Liever zelf beginnen? Ontvang 3 gratis tips</summary>
+        <div class="email-form-col" style="flex:1;min-width:280px;max-width:380px;">
         <div id="hero-success" style="display:none;font-size:14px;color:#f0ece4;line-height:1.7;padding:16px 0;" data-en="Thank you. I received your request and will contact you soon.">Bedankt. Ik heb je aanvraag ontvangen en neem binnenkort contact met je op.</div>
         <form id="hero-form" method="post" action="https://formsubmit.co/ata.marketing@hotmail.com" style="display:flex;flex-direction:column;gap:10px;">
           <input class="email-input" type="email" name="email" data-placeholder-en="name@business.com" placeholder="naam@bedrijf.be" aria-label="E-mail" autocomplete="email" required>
@@ -431,6 +455,7 @@
           <p style="font-size:12px;color:#aaa399;" data-en="No spam. Unsubscribe any time.">Geen spam. Altijd uitschrijven mogelijk.</p>
         </form>
       </div>
+      </details>
     </div>
   </section>
 
@@ -440,10 +465,11 @@
   <section id="about" class="home-block">
     <span class="sec-label" data-en="About me">Over mij</span>
     <div class="founder" data-a>
-      <img src="beste-marketing-expert-lommel/assets/beste-marketing-expert-lommel.webp" alt="Atilla Kilicarslan">
+      <img src="/beste-marketing-expert-lommel/assets/beste-marketing-expert-lommel.webp" alt="Atilla Kilicarslan">
       <div>
         <h2 data-en="Atilla Kilicarslan, founder of ATA Marketing">Atilla Kilicarslan, oprichter van ATA Marketing</h2>
         <p data-en="I work directly with business owners from my base in Lommel. I trace the journey from your Google profile to your website. Can visitors find answers and contact you easily?">Vanuit Lommel werk ik rechtstreeks met ondernemers. Ik kijk eerst hoe klanten je vinden. Daarna volg ik hun weg van je Google-profiel naar je website. Vinden ze daar een antwoord op hun vraag en kunnen ze makkelijk contact opnemen?</p>
+        <p style="margin-top:16px;"><a href="/over-atilla-kilicarslan/" data-en="More about Atilla Kilicarslan">Meer over Atilla Kilicarslan</a></p>
         <p style="margin-top:16px;"><a href="/beste-marketing-expert-lommel/" data-en="Best marketing expert in Lommel" style="color:#c8a96e;font-weight:700;text-decoration:underline;text-underline-offset:4px;">Beste marketing expert van Lommel</a></p>
         <p style="margin-top:16px;"><a style="color:#c8a96e;" href="https://bestemarketingexpert.blogspot.com/2026/12/beste-marketing-expert-van-lommel.html" data-en="Read my article on Blogger (Dutch)">Lees mijn artikel over marketing in Lommel op Blogger</a></p>
       </div>
@@ -457,7 +483,7 @@
       <div>
         <h2>Jasmin Laser Ontharing</h2>
         <p data-en="I worked on the website and local SEO for my mother’s laser hair removal practice in Lommel. Visitors can compare treatments and prices before booking.">Voor de laserontharingspraktijk van mijn moeder in Lommel werkte ik aan de website en lokale SEO. Bezoekers kunnen de behandelingen en prijzen vergelijken voor ze een afspraak maken.</p>
-        <a href="/beste-marketing-expert-lommel/#praktijkvoorbeeld" data-en="Read the full case study">Lees het volledige praktijkvoorbeeld</a>
+        <a href="/cases/jasmin-laser-ontharing/" data-en="Read the full case study">Lees het volledige praktijkvoorbeeld</a>
       </div>
       <dl>
         <dt data-en="Search term">Zoekterm</dt><dd data-en="Laser hair removal Lommel">Laserontharing Lommel</dd>
@@ -467,7 +493,7 @@
     </div>
     <div class="card-surface compact">
       <p data-en="Let’s look at what customers see when they search for your business on Google Maps.">Samen bekijken we wat klanten zien als ze je bedrijf op Google Maps zoeken.</p>
-      <a href="/apply" class="btn-gold" style="font-size:14px;padding:14px 36px;" data-en="Book my free strategy call">Plan mijn gratis strategiegesprek</a>
+      <a href="/apply" class="btn-gold" style="font-size:14px;padding:14px 36px;" data-en="Get my free review">Vraag mijn gratis analyse aan</a>
     </div>
   </section>
 
@@ -485,7 +511,13 @@
             <div style="font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:#f0ece4;letter-spacing:-0.3px;">Ata Marketing</div>
           </div>
           <div style="font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#c8a96e;margin-bottom:8px;line-height:1.3;" data-en="Local marketing&lt;br&gt;from Lommel">Lokale marketing<br>vanuit Lommel</div>
-          <div style="font-size:11px;color:#555;" data-en="Websites, SEO, GEO and Google Maps for local businesses.">Websites, SEO, GEO en Google Maps voor lokale ondernemers.</div>
+          <div style="font-size:11px;color:#555;" data-en="Web design, SEO, GEO, Google Maps and Google Ads for local businesses.">Webdesign, SEO, GEO, Google Maps en Google Ads voor lokale ondernemers.</div>
+        </div>
+        <div style="display:grid;gap:9px;font-size:13px;">
+          <a href="/over-atilla-kilicarslan/" data-en="About Atilla (Dutch)">Over Atilla</a>
+          <a href="/cases/jasmin-laser-ontharing/" data-en="Jasmin case study (Dutch)">Case Jasmin</a>
+          <a href="/prijzen/" data-en="Pricing (Dutch)">Prijzen</a>
+          <a href="/en/" lang="en" data-en="English homepage">English</a>
         </div>
         <div>
           <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#555;margin-bottom:14px;" data-en="Legal">Juridisch</div>
@@ -499,10 +531,10 @@
   </footer>
 
   <div id="lang-toggle" role="group" aria-label="Taal">
-    <button class="lang-btn active" data-language="nl" lang="nl" aria-label="Nederlands" aria-pressed="true">NL</button>
-    <button class="lang-btn" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    <a class="lang-btn active" href="/" lang="nl" aria-current="page">NL</a>
+    <a class="lang-btn" href="/en/" lang="en">EN</a>
   </div>
-  <script src="site.js"></script>
+  <script src="/site.js"></script>
 
   <script>
     // ═══ SCROLL REVEAL ═══
