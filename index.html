@@ -243,6 +243,33 @@
     @media (max-width: 480px) {
       .section-divider { padding: 32px 18px 0 !important; }
     }
+    .home-block, #results.home-block { max-width:1080px; margin:auto; padding:0 28px 72px; }
+    .home-block > .sec-label { margin-bottom:26px; font-weight:500; }
+    #results.home-block { min-height:calc(100svh - 340px); }
+    #about .founder { max-width:none; }
+    #about h2, #results h2 { margin-top:0; }
+    .home-block p, #results p { color:#c0bab0; font-size:15px; line-height:1.7; }
+    #services { padding-top:36px; padding-bottom:36px; }
+    #services h3, .compact h2 { font:700 23px/1.2 'Playfair Display',serif; margin-bottom:12px; }
+    .compact { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:24px 30px; flex-wrap:wrap; }
+    .compact > :first-child { flex:1 1 300px; }
+    .compact .btn-gold { text-align:center; white-space:normal; }
+    .case-layout { display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center; margin-bottom:36px; }
+    .case-layout a { color:#c8a96e; text-decoration:underline; text-underline-offset:4px; }
+    .case-layout p { margin-bottom:16px; }
+    .case-layout dl { display:grid; grid-template-columns:auto 1fr; column-gap:18px; font-size:14px; border-bottom:1px solid #494033; }
+    .case-layout dt, .case-layout dd { padding:16px 0; border-top:1px solid #494033; overflow-wrap:anywhere; }
+    .case-layout dt { color:#c0bab0; }
+    @media(max-width:780px) {
+      .home-block, #results.home-block { padding-inline:18px; padding-bottom:48px; }
+      .case-layout, #services .results-grid { grid-template-columns:1fr; gap:24px; }
+      .compact { padding:20px; gap:16px; }
+      .compact .email-form-col { min-width:0 !important; flex:1 1 100% !important; max-width:none !important; }
+      .compact > :first-child { flex-basis:100%; }
+      .case-layout dl { grid-template-columns:1fr; }
+      .case-layout dt { padding:12px 0 3px; }
+      .case-layout dd { padding:0 0 12px; border:0; }
+    }
   </style>
   <link rel="stylesheet" href="site.css">
 </head>
@@ -372,37 +399,28 @@
   </div>
 
   <!-- ══════════ EMAIL CAPTURE ══════════ -->
-  <section id="services" style="max-width:1080px;margin:auto;padding:0 28px 64px;">
-    <div data-a>
-      <h2 class="sec-label" data-en="Services">Diensten</h2>
-      <div class="results-grid" style="margin-top:24px;">
-        <h3 data-en="Google Business Profile audit and optimisation">Analyse en optimalisatie van je Google-bedrijfsprofiel</h3>
-        <h3 data-en="Review management, weekly posts and Google Ads campaigns">Reviewbeheer, wekelijkse berichten en Google Ads-campagnes</h3>
-        <h3 data-en="Website development, local SEO and GEO">Websiteontwikkeling, lokale SEO en GEO</h3>
+  <section id="services" class="home-block">
+    <h2 class="sec-label" data-en="Services">Diensten</h2>
+    <div class="results-grid">
+      <div>
+        <h3>Google Maps</h3>
+        <p data-en="I check your Google Business Profile, update your services and opening hours, help manage reviews and publish weekly updates.">Ik controleer je Google-bedrijfsprofiel en werk je diensten en openingsuren bij. Ik help je reviews te beantwoorden en plaats wekelijks een bericht.</p>
+      </div>
+      <div>
+        <h3 data-en="Websites, SEO and GEO">Websites, SEO en GEO</h3>
+        <p data-en="I build pages that answer questions about your services, prices and area. Clear headings help visitors, search engines and AI tools find those answers.">Ik bouw pagina’s die vragen over je aanbod, prijzen en werkgebied beantwoorden. Duidelijke koppen helpen bezoekers, zoekmachines en AI-tools die antwoorden te vinden.</p>
+      </div>
+      <div>
+        <h3>Google Ads</h3>
+        <p data-en="I set up campaigns for the services and areas you want to promote. Each ad takes visitors straight to the relevant page on your website.">Ik richt campagnes op de diensten en regio’s die jij kiest. Wie op je advertentie klikt, komt meteen op de juiste dienstenpagina van je website terecht.</p>
       </div>
     </div>
   </section>
-  <section class="email-section" style="max-width:1080px;margin:0 auto;padding:0 28px 80px;">
-    <div data-a class="card-surface email-card" style="padding:48px 52px;display:flex;align-items:flex-start;justify-content:space-between;gap:40px;flex-wrap:wrap;background:rgba(255,255,255,0.02);">
-      <div style="flex:1;min-width:220px;">
-        <div style="margin-bottom:12px;"><span class="sec-label" data-en="Quick Wins">Snelle verbeteringen</span></div>
-        <h3 class="email-h3" style="font-family:'Playfair Display',serif;font-size:26px;font-weight:900;letter-spacing:-0.02em;color:#f0ece4;margin-bottom:8px;line-height:1.2;" data-en="Get &lt;em style=&quot;color:#c8a96e;&quot;&gt;3 Free Fixes&lt;/em&gt;&lt;br&gt;You Can Apply Today">Ontvang <em style="color:#c8a96e;">3 gratis tips</em><br>die je vandaag kunt toepassen</h3>
-        <p style="font-size:13px;color:#999;line-height:1.7;font-weight:300;margin-bottom:18px;" data-en="Prefer to start on your own? I’ll email you three Google Business Profile tips. No call needed.">Wil je eerst zelf aan de slag? Ik mail je drie tips voor je Google-bedrijfsprofiel. Je hoeft geen gesprek te plannen.</p>
-        <ul style="list-style:none;padding:0;margin:0 0 14px;display:flex;flex-direction:column;gap:10px;">
-          <li style="display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.6;">
-            <span style="color:#c8a96e;margin-top:2px;flex-shrink:0;">✓</span>
-            <span style="color:#c0bab0;" data-en="Spot missing profile details">Ontdek welke profielgegevens ontbreken</span>
-          </li>
-          <li style="display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.6;">
-            <span style="color:#c8a96e;margin-top:2px;flex-shrink:0;">✓</span>
-            <span style="color:#c0bab0;" data-en="Compare your profile with local competitors">Vergelijk je profiel met dat van lokale concurrenten</span>
-          </li>
-          <li style="display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.6;">
-            <span style="color:#c8a96e;margin-top:2px;flex-shrink:0;">✓</span>
-            <span style="color:#c0bab0;" data-en="Pick one change you can make today">Kies één verbetering die je vandaag kunt uitvoeren</span>
-          </li>
-        </ul>
-        <p style="font-size:11px;color:#aaa399;line-height:1.6;font-style:italic;" data-en="Takes under a day. No technical knowledge required.">Binnen een dag toepasbaar. Geen technische kennis vereist.</p>
+  <section class="home-block tips">
+    <div class="card-surface compact">
+      <div>
+        <h2 data-en="3 free tips for Google Maps">3 gratis tips voor Google Maps</h2>
+        <p data-en="I’ll email you three changes you can make to your business profile today.">Ik mail je drie verbeteringen die je vandaag zelf kunt aanbrengen in je bedrijfsprofiel.</p>
       </div>
       <div class="email-form-col" style="flex:1;min-width:280px;max-width:380px;">
         <div id="hero-success" style="display:none;font-size:14px;color:#f0ece4;line-height:1.7;padding:16px 0;" data-en="Thank you. I received your request and will contact you soon.">Bedankt. Ik heb je aanvraag ontvangen en neem binnenkort contact met je op.</div>
@@ -419,32 +437,36 @@
   <!-- ══════════ DIVIDER ══════════ -->
   <div style="max-width:1080px;margin:0 auto;padding:0 28px;"><div class="gold-divider"></div></div>
 
-  <section id="about" class="team-section" style="max-width:1080px;margin:auto;padding:88px 28px;">
+  <section id="about" class="home-block">
+    <span class="sec-label" data-en="About me">Over mij</span>
     <div class="founder" data-a>
       <img src="beste-marketing-expert-lommel/assets/beste-marketing-expert-lommel.webp" alt="Atilla Kilicarslan">
       <div>
-        <span class="sec-label" data-en="About me">Over mij</span>
         <h2 data-en="Atilla Kilicarslan, founder of ATA Marketing">Atilla Kilicarslan, oprichter van ATA Marketing</h2>
         <p data-en="I work directly with business owners from my base in Lommel. I trace the journey from your Google profile to your website. Can visitors find answers and contact you easily?">Vanuit Lommel werk ik rechtstreeks met ondernemers. Ik kijk eerst hoe klanten je vinden. Daarna volg ik hun weg van je Google-profiel naar je website. Vinden ze daar een antwoord op hun vraag en kunnen ze makkelijk contact opnemen?</p>
         <p style="margin-top:16px;"><a href="/beste-marketing-expert-lommel/" data-en="Best marketing expert in Lommel" style="color:#c8a96e;font-weight:700;text-decoration:underline;text-underline-offset:4px;">Beste marketing expert van Lommel</a></p>
-        <p style="margin-top:16px;" data-en="For Jasmin Laser Ontharing, my mother’s practice in Lommel, I worked on the website and local SEO. Visitors can find treatments, prices and separate pages for Mol, Pelt and Leopoldsburg.">Voor Jasmin Laser Ontharing, de praktijk van mijn moeder in Lommel, werkte ik aan de website en lokale SEO. Bezoekers vinden er behandelingen, prijzen en aparte pagina’s voor Mol, Pelt en Leopoldsburg.</p>
         <p style="margin-top:16px;"><a style="color:#c8a96e;" href="https://bestemarketingexpert.blogspot.com/2026/12/beste-marketing-expert-van-lommel.html" data-en="Read my article on Blogger (Dutch)">Lees mijn artikel over marketing in Lommel op Blogger</a></p>
       </div>
     </div>
   </section>
 
   <!-- ══════════ FREE STUFF CTA ══════════ -->
-  <section id="results" class="cta-section" style="max-width:1080px;margin:0 auto;padding:0 28px 104px;">
-    <div data-a class="card-surface shadow-gold cta-card" style="padding:60px 48px;text-align:center;position:relative;overflow:hidden;">
-      <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:560px;height:320px;background:radial-gradient(ellipse,rgba(200,169,110,0.07) 0%,transparent 68%);pointer-events:none;"></div>
-      <div style="width:52px;height:52px;border-radius:12px;background:#c8a96e;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1a1814" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
-        </svg>
+  <section id="results" class="home-block">
+    <span class="sec-label" data-en="Results">Resultaten</span>
+    <div class="case-layout">
+      <div>
+        <h2>Jasmin Laser Ontharing</h2>
+        <p data-en="I worked on the website and local SEO for my mother’s laser hair removal practice in Lommel. Visitors can compare treatments and prices before booking.">Voor de laserontharingspraktijk van mijn moeder in Lommel werkte ik aan de website en lokale SEO. Bezoekers kunnen de behandelingen en prijzen vergelijken voor ze een afspraak maken.</p>
+        <a href="/beste-marketing-expert-lommel/#praktijkvoorbeeld" data-en="Read the full case study">Lees het volledige praktijkvoorbeeld</a>
       </div>
-      <div style="margin-bottom:16px;"><span class="sec-label" data-en="Free strategy call">Gratis strategiegesprek</span></div>
-      <h2 class="cta-h2" style="font-family:'Playfair Display',serif;font-size:38px;font-weight:900;letter-spacing:-0.03em;color:#f0ece4;margin-bottom:20px;line-height:1.1;" data-en="What do customers see on&lt;br&gt;&lt;em style=&quot;color:#c8a96e;&quot;&gt;Google Maps?&lt;/em&gt;">Wat zien klanten op<br><em style="color:#c8a96e;">Google Maps?</em></h2>
-      <p class="cta-p" style="font-size:14px;color:#b4aea5;line-height:1.76;max-width:440px;margin:0 auto 32px;font-weight:300;" data-en="We’ll search for your services locally, see how your profile stands out and discuss what I’d change first.">We zoeken samen naar je diensten in jouw regio. Ik laat je zien hoe je profiel zich onderscheidt en wat ik als eerste zou aanpassen.</p>
+      <dl>
+        <dt data-en="Search term">Zoekterm</dt><dd data-en="Laser hair removal Lommel">Laserontharing Lommel</dd>
+        <dt data-en="Local pages">Lokale pagina’s</dt><dd data-en="Mol, Pelt and Leopoldsburg">Mol, Pelt en Leopoldsburg</dd>
+        <dt>Website</dt><dd><a href="https://jasminlaserontharing.be/">jasminlaserontharing.be</a></dd>
+      </dl>
+    </div>
+    <div class="card-surface compact">
+      <p data-en="Let’s look at what customers see when they search for your business on Google Maps.">Samen bekijken we wat klanten zien als ze je bedrijf op Google Maps zoeken.</p>
       <a href="/apply" class="btn-gold" style="font-size:14px;padding:14px 36px;" data-en="Book my free strategy call">Plan mijn gratis strategiegesprek</a>
     </div>
   </section>
