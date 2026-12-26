@@ -41,11 +41,15 @@ function restoreLanguage() {
   if (document.documentElement.lang !== language) setLang(language)
 }
 
-document.querySelectorAll('.lang-btn').forEach(button => {
-  button.addEventListener('click', () => setLang(button.dataset.language))
-})
-restoreLanguage()
-window.addEventListener('pageshow', restoreLanguage)
+if (document.querySelector('button[data-language]')) {
+  document.querySelectorAll('.lang-btn').forEach(button => {
+    button.addEventListener('click', () => setLang(button.dataset.language))
+  })
+  restoreLanguage()
+  window.addEventListener('pageshow', restoreLanguage)
+} else {
+  try { sessionStorage.setItem('ata-language', document.documentElement.lang === 'en' ? 'en' : 'nl') } catch {}
+}
 
 const form = document.querySelector('#apply-form, #hero-form')
 if (form) {
