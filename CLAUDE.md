@@ -29,7 +29,7 @@
 
 ## Preview en publicatie
 1. Controleer branchstatus en commit gevraagde wijzigingen op preview. Verifieer na een websitewijziging de bijbehorende automatische Cloudflare-deployment; voer gerichte tests uit.
-2. Maak of actualiseer bij websitewijzigingen de PR preview → master. Geef directe preview- en PR-link; vermeld ontbrekende verificatie.
+2. Bij normale websitewijzigingen volstaan een push naar preview en de klikbare previewlink; vermeld ontbrekende verificatie. Maak of actualiseer de PR preview → master uitsluitend wanneer de gebruiker expliciet vraagt om te publiceren.
 3. De gebruiker publiceert standaard zelf via Merge pull request → Confirm merge. Merge alleen als hij expliciet vraagt dat jij publiceert. Controleer vóór publicatie de volledige merge en toepasselijke openstaande punten in `scripts/release-review.md`. Geen ongevraagde audits of configuratieaanpassingen.
 
-Rapporteer kort: gewijzigd, preview/PR indien van toepassing, teststatus en eventuele blokkades.
+Rapporteer kort: gewijzigd, preview (PR alleen bij publicatie), teststatus en eventuele blokkades.
