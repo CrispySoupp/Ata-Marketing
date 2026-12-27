@@ -32,6 +32,13 @@ for f in sorted(out.rglob("*.html")):
         except ValueError as e:
             errors.append(f"{rel}: ongeldige JSON-LD ({e})")
 
+# Meting loopt uitsluitend via analytics.js, een keer per pagina (voorkomt dubbele tracking).
+for rel, html in pages.items():
+    if html.count('src="/analytics.js"') != 1:
+        errors.append(f"{rel}: analytics.js niet precies een keer geladen")
+    if re.search(r"googletagmanager|gtag\(", html):
+        errors.append(f"{rel}: losse Google-tag buiten analytics.js")
+
 sitemap = (out / "sitemap.xml").read_text(encoding="utf-8")
 urls = re.findall(r"<loc>(.*?)</loc>", sitemap)
 if len(urls) != len(set(urls)):

@@ -68,16 +68,19 @@ if (form) {
       document.getElementById('selection-error').hidden = true
     }
     submit.disabled = true
+    const spam = Boolean(form.querySelector('[name="_honey"]')?.value)
     try {
       const response = await fetch('https://formsubmit.co/ajax/ata.marketing@hotmail.com', {
         method: 'POST',
         headers: { Accept: 'application/json' },
-        body: new FormData(form)
+        body: new FormData(form),
+        signal: AbortSignal.timeout(20000)
       })
       const result = await response.json()
       if (!response.ok || String(result.success) !== 'true') throw new Error('Submission failed')
       form.style.display = 'none'
       document.querySelector('#hero-success, #form-success').style.display = 'block'
+      if (!spam) window.ataAnalytics?.track('aanvraag_profielanalyse')
     } catch {
       error.hidden = false
     } finally {

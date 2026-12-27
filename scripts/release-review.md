@@ -31,31 +31,38 @@ Voorwaarden, nog niet geregeld (niet verzonnen):
 
 Privacy:
 - [ ] Bewaartermijnen per doel.
-- [ ] FormSubmit: privacyvoorwaarden, opslag, locatie en verwerkersovereenkomst niet geverifieerd (site niet bereikbaar vanuit de werkomgeving).
+- [ ] FormSubmit: privacyvoorwaarden, opslag, locatie en verwerkersovereenkomst niet geverifieerd (formsubmit.co niet bereikbaar vanuit de werkomgeving, opnieuw geprobeerd op 27 december 2026).
 - [ ] Doorgiftewaarborgen voor FormSubmit, Microsoft, Cloudflare en Google.
 - [ ] Verwerkersovereenkomst met klanten als het reviewsysteem gegevens van hun klanten verwerkt.
 - [ ] Overweeg Google Fonts zelf te hosten.
 
 Bronnen: FOD Economie (identificatiegegevens op bedrijfswebsites) en Richtlijn 2011/83/EU alleen via zoeksamenvattingen geraadpleegd, niet de volledige officiële teksten.
 
-## Implementatietaken vóór productiepublicatie
+## Analytics, toestemming en conversies (zondag 27 december 2026, op preview)
 
-- [ ] GA4 (G-WCFP2RYC5J) inbouwen met toestemming vooraf en intrekken; cookiebeleid bijwerken. Nu niet actief.
-- [ ] Conversiemeting: verzonden aanvragen, klikken op e-mail en aanvraagknoppen, herkomstveld "gevonden_via".
+- [x] GA4 G-WCFP2RYC5J centraal via `analytics.js`; laadt alleen na toestemming en alleen op atamarketing.be. Preview stuurt niets (events blijven in `window.dataLayer`).
+- [x] Toestemmingsbanner met gelijke knoppen, "Cookie-instellingen" in footer en cookiebeleid; keuze 6 maanden; intrekken stopt meting en wist `_ga`-cookies.
+- [x] Events: `aanvraag_profielanalyse`, `aanvraag_samenwerking` (alleen na geslaagde FormSubmit-respons), `contact_email_click`, `contact_phone_click`. Geen persoonsgegevens; `gevonden_via` gaat alleen per e-mail.
+- [x] Privacyverklaring en cookiebeleid aangepast; honeypot en time-out op het aanvraagformulier.
+- [x] Lokaal getest met nagebootste Google- en FormSubmit-antwoorden (27 controles geslaagd). Niet getest: echt GA4-verkeer en echte verzending.
+- Niet ingebouwd (niet gevraagd): klikken op aanvraagknoppen.
 
-## Technische eindcontrole
+Handmatig in Google Analytics, vóór publicatie:
+- [ ] Verbeterde meting: "Formulierinteracties" uitzetten (anders telt GA4 eigen form_start/form_submit).
+- [ ] Gegevensbewaring controleren: 2 maanden (zo staat het in de privacyverklaring).
+- [ ] Google-signalen uit; gegevensverwerkingsvoorwaarden accepteren.
+- [ ] Na publicatie: toestemming geven, in Realtime controleren, en de twee aanvraag-events als belangrijke gebeurtenis markeren.
 
-FormSubmit blijft het formuliersysteem.
-
-- [ ] Daadwerkelijke formulierverzending testen.
-- [ ] Privacycontrole FormSubmit en doorgiften (zie Privacy hierboven).
-- [ ] Conversietracking.
+Echte verzendtest (alleen na toestemming van Atilla; verstuurt e-mail):
+1. Op preview: /apply, /samenwerken/ en /en/collaborate/ elk een keer invullen met "TEST" als naam en eigen e-mailadres, inclusief "gevonden via".
+2. Controleren: succesmelding, mail in ata.marketing@hotmail.com (ook ongewenste mail), alle velden aanwezig. Een activatiemail van FormSubmit eerst bevestigen.
+3. In de browserconsole na accepteren: `dataLayer` bevat het juiste event.
 
 ## Overige publicatievoorwaarden
 
 - [ ] Publicatiedatum: de vijf nieuwe pagina's, hun JSON-LD en `sitemap.xml` tonen 27 december 2026. Zet bij publicatie de echte datum.
 - [ ] Controleer prijzen van Offlow en ClickForest op de publicatiedag; pas bedrag en controledatum aan.
-- [ ] Test beide formulieren na overleg met Atilla (verstuurt echte e-mail), inclusief `gevonden_via`.
+- [ ] Test de formulieren na overleg met Atilla (verstuurt echte e-mail), inclusief `gevonden_via`.
 - [ ] Structured data controleren met de validators van Google en Schema.org.
 - [ ] Na publicatie: sitemap-URL's (200), `/google-ads/` en onbekende URL (404), leesbaar e-mailadres in ruwe HTML, oude live URL's.
 - [ ] Na publicatie: sitemap indienen in Search Console en opname in generatieve AI-functies controleren.
@@ -69,6 +76,6 @@ FormSubmit blijft het formuliersysteem.
 - [x] Meting in incognitovenster: de aangeleverde schermafbeelding is zo gemaakt (bevestigd door Atilla op zondag 27 december 2026).
 - [ ] Pas na definitieve websiteafwerking: artikelen op Blogger, Medium en Substack controleren en eventueel aanpassen.
 - Bevestig directe openbare URL’s van Medium, Substack, LinkedIn, bedrijfsprofiel, andere vermeldingen en YouTube. Gebruik alleen publiceerbare, verifieerbare reviews met toestemming.
-- Search Console: controleer sitemapindiening na release, indexering en nulmeting voor klikken, vertoningen en posities. Voor AI-vermeldingen dezelfde vragen, datum, taal, zoekdienst en bronlinks vastleggen. Geen extra tracking zonder akkoord.
+- Search Console: controleer sitemapindiening na release, indexering en nulmeting voor klikken, vertoningen en posities. Voor AI-vermeldingen dezelfde vragen, datum, taal, zoekdienst en bronlinks vastleggen. Geen extra tracking buiten de hierboven beschreven GA4-meting zonder akkoord.
 - Bevestig beoogde landen en talen vóór verdere vertalingen en internationale claims. Alleen de homepages vormen een vertaalpaar.
 - WWW 522: aparte toestemming voor Cloudflare vereist. Controleer proxy en TLS voor www. Match alleen http.host eq "www.atamarketing.be". Doel concat("https://atamarketing.be", http.request.uri.path), status 301, query behouden. Test HTTP en HTTPS met pad en query. Laat crawlerbeleid ongemoeid.

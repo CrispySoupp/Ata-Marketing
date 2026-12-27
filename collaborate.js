@@ -68,6 +68,7 @@ form.addEventListener('submit', async event => {
   next.disabled = back.disabled = true
   next.textContent = next.dataset.busy
   failed.hidden = true
+  const spam = Boolean(form.querySelector('[name="_honey"]')?.value)
   try {
     const response = await fetch('https://formsubmit.co/ajax/ata.marketing@hotmail.com', {
       method: 'POST',
@@ -81,6 +82,7 @@ form.addEventListener('submit', async event => {
     form.hidden = true
     done.hidden = false
     done.focus()
+    if (!spam) window.ataAnalytics?.track('aanvraag_samenwerking')
   } catch {
     failed.hidden = false
     next.textContent = next.dataset.send
