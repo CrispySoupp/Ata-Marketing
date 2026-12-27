@@ -41,3 +41,10 @@ body {background:#1a1814;color:#f0ece4;font:16px/1.7 'DM Sans',sans-serif}
  .explain {display:block}
  .detail h2 {font-size:24px}
 }
+.detail ul,.detail ol {color:#c0bab0;margin:14px 0 24px;padding-left:22px}
+.detail li {margin:8px 0}
+.detail .detail-intro .byline,.detail .detail-intro .byline a {font:400 14px/1.6 'DM Sans',sans-serif;letter-spacing:0;text-transform:none}
+.table-scroll {overflow-x:auto}
+.detail table {width:100%;min-width:560px;border-collapse:collapse;color:#c0bab0;font-size:15px}
+.detail th,.detail td {padding:12px 14px 12px 0;text-align:left;vertical-align:top;border-bottom:1px solid #493e2e;overflow-wrap:normal}
+.detail thead th,.detail tbody th {color:#f0ece4;font-weight:500}

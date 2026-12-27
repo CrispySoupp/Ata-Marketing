@@ -24,7 +24,7 @@
       <noscript><p>Deze vragenlijst werkt met JavaScript. Mail me gerust op <a href="mailto:ata.marketing@hotmail.com">ata.marketing@hotmail.com</a>.</p></noscript>
     </section>
     <form id="questions" novalidate hidden>
-      <div class="progress" role="progressbar" aria-label="Voortgang" aria-valuemin="1" aria-valuemax="7"><span></span></div>
+      <div class="progress" role="progressbar" aria-label="Voortgang" aria-valuemin="1" aria-valuemax="8"><span></span></div>
       <p class="count" aria-live="polite" data-template="Vraag {n} van {total}"></p>
       <input type="hidden" name="_subject" value="Nieuwe samenwerkingsaanvraag — ATA Marketing">
       <input type="hidden" name="_template" value="table">
@@ -56,6 +56,10 @@
         <fieldset class="step" data-step="7" hidden>
           <label for="q7">Wat is je website? <span class="optional">(optioneel)</span></label>
           <input id="q7" name="Website" type="text" inputmode="url" autocomplete="url" maxlength="200" pattern="\s*(https?://)?[^\s.]+(\.[^\s.]+)+\S*\s*">
+        </fieldset>
+        <fieldset class="step" data-step="8" hidden>
+          <label for="q8">Hoe heb je ons gevonden? <span class="optional">(optioneel)</span></label>
+          <input id="q8" name="Gevonden via" type="text" maxlength="150">
           <p class="privacy">Je antwoorden worden via FormSubmit per e-mail naar ata.marketing@hotmail.com gestuurd. Ik gebruik ze om je aanvraag te beoordelen en contact met je op te nemen.</p>
         </fieldset>
       <p class="error" id="invalid" role="alert" hidden data-required="Vul dit veld in om verder te gaan." data-email="Vul een geldig e-mailadres in." data-website="Vul een geldig webadres in of laat dit veld leeg."></p>

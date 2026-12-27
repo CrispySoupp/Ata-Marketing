@@ -4,7 +4,35 @@ Alleen voor interne beoordeling. scripts/ valt buiten de Pages-build.
 
 ## Aanbod en voorwaarden
 
-Laat Atilla de concepttekst in terms.html en de NL/EN-aanvraagtekst expliciet goedkeuren vóór publicatie. Het nieuwe Google Maps-aanbod is €250 per maand met een top 3-doel binnen 90 dagen, zonder garantie. De oude aanvraagpagina noemde een facturatiepauze en de oude voorwaarden een volledige terugbetaling. Controleer welke afspraken voor bestaande klanten en eerdere offertes gelden. Laat die rechten intact. Bevestig btw, startmoment, betaalwijzen, exclusiviteit, rapportage, looptijd en opzegging met juridisch advies. Voeg geen regeling toe zonder akkoord.
+Atilla bevestigde op zondag 27 december 2026 de feiten: Google Maps €250 per maand gedurende drie maanden of €750 eenmalig, top 3 binnen 90 dagen of geld terug (alleen Maps), webdesign €500 tot €1.500, SEO/GEO op offerte, Google Ads niet actief aangeboden, KBO uitgesteld. Bestaande afspraken en rechten van klanten blijven intact.
+
+## Open punten die publicatie op live blokkeren
+
+- [ ] J1 Meting: meetinstrument, punt of raster, meetdag, en of één meting in de top 3 volstaat of de positie moet aanhouden.
+- [ ] J2 Medewerking: wat de klant aanlevert, binnen welke termijn, en wat bij vertraging of een geschorst Google-profiel.
+- [ ] J3 Terugbetaling: wat "investering" omvat, hoe aan te vragen en binnen welke termijn betaald wordt.
+- [ ] J4 Start en einde: bevestig dat de 90 dagen starten bij toegang tot de accounts; wat gebeurt na drie maanden.
+- [ ] J5 Juridische controle van garantietekst en voorwaarden, ook voor consumenten.
+- [ ] J6 Btw: inclusief, exclusief of vrijgesteld. Daarna overal (ook structured data, `valueAddedTaxIncluded`) vermelden.
+- [ ] J7 KBO uitgesteld: mogen betaalde opdrachten en facturen vóór inschrijving? `/terms` belooft een factuur.
+- [ ] J8 Privacyverklaring ontbreekt (zie concept hieronder).
+
+## Implementatietaken vóór productiepublicatie
+
+- [ ] Google Analytics 4 (meet-ID G-WCFP2RYC5J) inbouwen.
+- [ ] Cookieconsent: GA4 pas laden na toestemming, keuze kunnen intrekken, opnemen in de privacy-/cookieverklaring.
+- [ ] Conversiemeting: verzonden aanvragen (`/apply`, `/samenwerken/`, `/en/collaborate/`), klikken op e-mail en op de aanvraagknoppen, met herkomstveld "gevonden_via".
+
+## Overige publicatievoorwaarden
+
+- [ ] Publicatiedatum: de vijf nieuwe pagina's, hun JSON-LD en `sitemap.xml` tonen 27 december 2026. Zet bij publicatie de echte datum.
+- [ ] Controleer prijzen van Offlow en ClickForest op de publicatiedag; pas bedrag en controledatum aan.
+- [ ] Test beide formulieren na overleg met Atilla (verstuurt echte e-mail), inclusief `gevonden_via`.
+- [ ] Structured data controleren met de validators van Google en Schema.org.
+- [ ] Na publicatie: sitemap-URL's (200), `/google-ads/` en onbekende URL (404), leesbaar e-mailadres in ruwe HTML, oude live URL's.
+- [ ] Na publicatie: sitemap indienen in Search Console en opname in generatieve AI-functies controleren.
+- [ ] 301 van `www` naar het hoofddomein in Cloudflare (alleen met toestemming, zie onderaan).
+- [ ] Ontbrekende bedrijfsgegevens (telefoon, adres, gemeenten, profiel-URL's) en tweede case: alleen toevoegen met echte gegevens.
 
 ## Privacyconcept voor beoordeling
 
