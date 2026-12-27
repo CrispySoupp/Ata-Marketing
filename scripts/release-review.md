@@ -113,3 +113,7 @@ Opmerkingen:
 - Search Console: controleer sitemapindiening na release, indexering en nulmeting voor klikken, vertoningen en posities. Voor AI-vermeldingen dezelfde vragen, datum, taal, zoekdienst en bronlinks vastleggen. Geen extra tracking buiten de hierboven beschreven GA4-meting zonder akkoord.
 - Bevestig beoogde landen en talen vóór verdere vertalingen en internationale claims. Alleen de homepages vormen een vertaalpaar.
 - WWW 522: aparte toestemming voor Cloudflare vereist. Controleer proxy en TLS voor www. Match alleen http.host eq "www.atamarketing.be". Doel concat("https://atamarketing.be", http.request.uri.path), status 301, query behouden. Test HTTP en HTTPS met pad en query. Laat crawlerbeleid ongemoeid.
+
+## Designupgrade (zondag 27 december 2026)
+
+- [x] `premium.css` en `motion.js` op alle pagina's; homepage NL/EN heringedeeld. 21 pagina's op 360, 768 en 1280 px zonder horizontale scroll of fouten; formulieren, toestemming, menu en FAQ opnieuw getest met nagebootste antwoorden. Visuele eindbeoordeling: Atilla.
