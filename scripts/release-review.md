@@ -43,6 +43,14 @@ Bronnen: FOD Economie (identificatiegegevens op bedrijfswebsites) en Richtlijn 2
 - [ ] GA4 (G-WCFP2RYC5J) inbouwen met toestemming vooraf en intrekken; cookiebeleid bijwerken. Nu niet actief.
 - [ ] Conversiemeting: verzonden aanvragen, klikken op e-mail en aanvraagknoppen, herkomstveld "gevonden_via".
 
+## Technische eindcontrole
+
+FormSubmit blijft het formuliersysteem.
+
+- [ ] Daadwerkelijke formulierverzending testen.
+- [ ] Privacycontrole FormSubmit en doorgiften (zie Privacy hierboven).
+- [ ] Conversietracking.
+
 ## Overige publicatievoorwaarden
 
 - [ ] Publicatiedatum: de vijf nieuwe pagina's, hun JSON-LD en `sitemap.xml` tonen 27 december 2026. Zet bij publicatie de echte datum.
@@ -57,8 +65,8 @@ Bronnen: FOD Economie (identificatiegegevens op bedrijfswebsites) en Richtlijn 2
 ## Bewijs en accounts
 
 - Bewijs Jasmin: uitsnede in cases/jasmin-laser-ontharing/. De volledige schermafbeelding staat bewust niet in Git (openbare repository; herkenbaar gezicht en gegevens van derden): Atilla bewaart het origineel.
-- [ ] Toestemming van de praktijk voor case en schermafbeelding bevestigen.
-- [ ] Meting herhalen in een privévenster: de opname toont de praktijk onder "Recent", dus personalisatie is niet uitgesloten.
+- [x] Toestemming voor de case en schermafbeelding verkregen (bevestigd door Atilla op zondag 27 december 2026).
+- [x] Meting in incognitovenster: de aangeleverde schermafbeelding is zo gemaakt (bevestigd door Atilla op zondag 27 december 2026).
 - [ ] Pas na definitieve websiteafwerking: artikelen op Blogger, Medium en Substack controleren en eventueel aanpassen.
 - Bevestig directe openbare URL’s van Medium, Substack, LinkedIn, bedrijfsprofiel, andere vermeldingen en YouTube. Gebruik alleen publiceerbare, verifieerbare reviews met toestemming.
 - Search Console: controleer sitemapindiening na release, indexering en nulmeting voor klikken, vertoningen en posities. Voor AI-vermeldingen dezelfde vragen, datum, taal, zoekdienst en bronlinks vastleggen. Geen extra tracking zonder akkoord.
