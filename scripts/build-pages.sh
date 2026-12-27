@@ -15,7 +15,7 @@ while IFS= read -r -d '' path; do
   cp -- "$path" "$out/$path"
 done < <(git ls-files -z)
 
-for required in index.html en/index.html apply.html terms.html 404.html beste-marketing-expert-lommel/index.html google-maps-optimalisatie/index.html seo-lommel/index.html ai-seo-geo/index.html webdesign-lommel/index.html prijzen/index.html over-atilla-kilicarslan/index.html cases/jasmin-laser-ontharing/index.html niet-zichtbaar-op-google-maps/index.html website-zonder-aanvragen/index.html chatgpt-noemt-mijn-bedrijf-niet/index.html wat-kost-lokale-seo/index.html marketing-freelancer-of-bureau/index.html site.css site.js detail.css navigation.css navigation.js robots.txt sitemap.xml favicon.svg; do
+for required in index.html en/index.html apply.html terms.html 404.html beste-marketing-expert-lommel/index.html google-maps-optimalisatie/index.html seo-lommel/index.html ai-seo-geo/index.html webdesign-lommel/index.html prijzen/index.html over-atilla-kilicarslan/index.html cases/jasmin-laser-ontharing/index.html niet-zichtbaar-op-google-maps/index.html website-zonder-aanvragen/index.html chatgpt-noemt-mijn-bedrijf-niet/index.html wat-kost-lokale-seo/index.html marketing-freelancer-of-bureau/index.html design.css site.css site.js detail.css navigation.css navigation.js robots.txt sitemap.xml favicon.svg; do
   test -s "$out/$required"
 done
 oversized=$(find "$out" -type f -size +26214400c -print -quit)
