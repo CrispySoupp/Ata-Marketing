@@ -79,6 +79,7 @@ Opmerkingen:
 - De nu live site geeft 200 (homepage) op onbekende URL's; de nieuwe versie heeft een echte 404.
 - `/google-ads/` op preview kan uit de cache nog 200 geven; met een nieuwe query 404 en niet in het buildpakket.
 - /apply heeft geen time-out bij een hangende verbinding (bewust verwijderd in bb87674).
+- Gemeten op zondag 27 december 2026: `https://www.atamarketing.be` geeft 522; `http://atamarketing.be` geeft 301 naar https. `http://www` niet getest.
 - Niet getest: echte verzending, echt GA4-verkeer, externe links, Google- en Schema.org-validators.
 
 ## Verplichte productiecontrole direct na publicatie (atamarketing.be)
