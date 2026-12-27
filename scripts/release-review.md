@@ -125,3 +125,11 @@ Drie formulieren elk één keer met TEST verzonden. Atilla: mails ontvangen. In 
 ## Designupgrade (zondag 27 december 2026)
 
 - [x] `premium.css` en `motion.js` op alle pagina's; homepage NL/EN heringedeeld. 21 pagina's op 360, 768 en 1280 px zonder horizontale scroll of fouten; formulieren, toestemming, menu en FAQ opnieuw getest met nagebootste antwoorden. Visuele eindbeoordeling: Atilla.
+
+## Formulierverzending (zondag 27 december 2026, preview)
+
+- Oorzaak: FormSubmit antwoordt traag (16 tot 30 s gemeten op verzoeken zonder verzending); de limiet van 20 s gaf een foutmelding terwijl de mail wel aankwam.
+- `form-send.js` + `functions/api/aanvraag.js` (Resend). Zonder `RESEND_API_KEY` valt de browser terug op FormSubmit (limiet 75 s).
+- Getest met nagebootste antwoorden; niet getest: echte verzending, Resend, echt GA4-verkeer.
+- [ ] Resend-account, domein atamarketing.be verifiëren, `RESEND_API_KEY` en `MAIL_FROM` als secret in Cloudflare Pages (preview en productie).
+- [ ] Privacy: voorwaarden en verwerkersovereenkomst van Resend niet geverifieerd.

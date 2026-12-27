@@ -55,8 +55,10 @@ const form = document.querySelector('#apply-form, #hero-form')
 if (form) {
   const submit = form.querySelector('button[type="submit"]')
   const error = form.querySelector('[role="alert"]')
+  let sending = false
   form.addEventListener('submit', async event => {
     event.preventDefault()
+    if (sending) return
     error.hidden = true
     if (form.id === 'apply-form') {
       const missing = ['phone-code', 'country'].find(id => !document.getElementById(id + '-value').value)
@@ -67,23 +69,27 @@ if (form) {
       }
       document.getElementById('selection-error').hidden = true
     }
-    submit.disabled = true
+    sending = submit.disabled = true
+    window.ataBusy(submit, true)
     const spam = Boolean(form.querySelector('[name="_honey"]')?.value)
-    try {
-      const response = await fetch('https://formsubmit.co/ajax/ata.marketing@hotmail.com', {
-        method: 'POST',
-        headers: { Accept: 'application/json' },
-        body: new FormData(form)
-      })
-      const result = await response.json()
-      if (!response.ok || String(result.success) !== 'true') throw new Error('Submission failed')
+    const outcome = await window.ataSend(form)
+    window.ataBusy(submit, false)
+    if (outcome === 'ok') {
       form.style.display = 'none'
-      document.querySelector('#hero-success, #form-success').style.display = 'block'
+      const success = document.querySelector('#hero-success, #form-success')
+      success.style.display = 'block'
+      success.tabIndex = -1
+      success.focus({ preventScroll: true })
+      success.scrollIntoView({ block: 'center' })
       if (!spam) window.ataAnalytics?.track('aanvraag_profielanalyse')
-    } catch {
-      error.hidden = false
-    } finally {
-      submit.disabled = false
+      return
     }
+    error.hidden = false
+    if (outcome === 'unknown') {
+      // Knop blijft uit: nogmaals versturen kan een dubbele aanvraag geven.
+      error.textContent = window.ataUnknownText()
+      return
+    }
+    sending = submit.disabled = false
   })
 }
