@@ -131,3 +131,5 @@ textarea,input[type=text],input[type=email]{border-width:1px}
 footer{border-top-color:var(--line)!important;padding-bottom:0!important}
 body:has(#lang-toggle) footer{padding-bottom:76px!important}
 @media(max-width:600px){#lang-toggle{right:10px;bottom:10px;padding:3px}#lang-toggle .lang-btn{padding:7px 10px}}
+.offer-note a,.stat-badge a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.detail .detail-intro p a{font:inherit;letter-spacing:0;text-transform:none}

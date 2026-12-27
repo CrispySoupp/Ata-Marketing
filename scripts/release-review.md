@@ -51,3 +51,11 @@ De samenwerkingsvragenlijst (/samenwerken/ en /en/collaborate/) verzendt antwoor
 - Search Console: controleer sitemapindiening na release, indexering en nulmeting voor klikken, vertoningen en posities. Voor AI-vermeldingen dezelfde vragen, datum, taal, zoekdienst en bronlinks vastleggen. Geen extra tracking zonder akkoord.
 - Bevestig beoogde landen en talen vóór verdere vertalingen en internationale claims. Alleen de homepages vormen een vertaalpaar.
 - WWW 522: aparte toestemming voor Cloudflare vereist. Controleer proxy en TLS voor www. Match alleen http.host eq "www.atamarketing.be". Doel concat("https://atamarketing.be", http.request.uri.path), status 301, query behouden. Test HTTP en HTTPS met pad en query. Laat crawlerbeleid ongemoeid.
+
+## Open punten uit de copyronde (zondag 27 december 2026)
+
+- [ ] J9 Na de drie maanden: stopt het beheer (wekelijkse berichten en verslagen) of loopt het door? Voorwaarden zeggen alleen "tijdens de samenwerking".
+- [ ] J10 Maandbetaling: wanneer worden de drie termijnen van €250 gefactureerd? Voorwaarden spreken over één factuur "voor het afgesproken bedrag".
+- [ ] J11 Beschermde pagina: "De website wordt gevonden bij een webzoekopdracht naar laserontharing in Lommel" is niet bewezen; "beoordeel zelf mijn resultaten" terwijl er geen gemeten resultaten staan. Niet aangepast.
+- [ ] J12 Het externe Blogger-artikel (gelinkt op de homepages) is niet gecontroleerd op aanbod en prijzen.
+- [ ] J13 Antwoordtermijn op aanvragen en levertijd van de gratis video zijn nergens vermeld; alleen toevoegen als Atilla ze bevestigt.
