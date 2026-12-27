@@ -133,3 +133,9 @@ body:has(#lang-toggle) footer{padding-bottom:76px!important}
 @media(max-width:600px){#lang-toggle{right:10px;bottom:10px;padding:3px}#lang-toggle .lang-btn{padding:7px 10px}}
 .offer-note a,.stat-badge a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .detail .detail-intro p a{font:inherit;letter-spacing:0;text-transform:none}
+.proof figure{margin:8px 0 20px}.detail .proof img{float:none;width:100%;max-width:385px;margin:0;border-radius:var(--radius);border:1px solid var(--line-strong)}
+.proof figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.form-privacy{font-size:13px;color:var(--muted);margin:0}.form-privacy a,.privacy a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.draft-note{border:1px solid var(--gold);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--cream);margin:0 0 28px}
+.tos-p a,.tos-ul a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.detail table:not(:has(tr>:nth-child(3))){min-width:0}
