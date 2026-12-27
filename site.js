@@ -73,8 +73,7 @@ if (form) {
       const response = await fetch('https://formsubmit.co/ajax/ata.marketing@hotmail.com', {
         method: 'POST',
         headers: { Accept: 'application/json' },
-        body: new FormData(form),
-        signal: AbortSignal.timeout(20000)
+        body: new FormData(form)
       })
       const result = await response.json()
       if (!response.ok || String(result.success) !== 'true') throw new Error('Submission failed')

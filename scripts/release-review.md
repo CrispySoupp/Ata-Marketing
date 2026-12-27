@@ -43,7 +43,7 @@ Bronnen: FOD Economie (identificatiegegevens op bedrijfswebsites) en Richtlijn 2
 - [x] GA4 G-WCFP2RYC5J centraal via `analytics.js`; laadt alleen na toestemming en alleen op atamarketing.be. Preview stuurt niets (events blijven in `window.dataLayer`).
 - [x] Toestemmingsbanner met gelijke knoppen, "Cookie-instellingen" in footer en cookiebeleid; keuze 6 maanden; intrekken stopt meting en wist `_ga`-cookies.
 - [x] Events: `aanvraag_profielanalyse`, `aanvraag_samenwerking` (alleen na geslaagde FormSubmit-respons), `contact_email_click`, `contact_phone_click`. Geen persoonsgegevens; `gevonden_via` gaat alleen per e-mail.
-- [x] Privacyverklaring en cookiebeleid aangepast; honeypot en time-out op het aanvraagformulier.
+- [x] Privacyverklaring en cookiebeleid aangepast; honeypot op het aanvraagformulier.
 - [x] Lokaal getest met nagebootste Google- en FormSubmit-antwoorden (27 controles geslaagd). Niet getest: echt GA4-verkeer en echte verzending.
 - Niet ingebouwd (niet gevraagd): klikken op aanvraagknoppen.
 
@@ -53,7 +53,9 @@ Handmatig in Google Analytics, vóór publicatie:
 - [ ] Google-signalen uit; gegevensverwerkingsvoorwaarden accepteren.
 - [ ] Na publicatie: toestemming geven, in Realtime controleren, en de twee aanvraag-events als belangrijke gebeurtenis markeren.
 
-Echte verzendtest (alleen na toestemming van Atilla; verstuurt e-mail):
+Verzendtest zondag 27 december 2026 (met toestemming, vanuit de werkomgeving): /apply en /samenwerken/ verstuurd, geen antwoord van FormSubmit binnen 20 seconden, dus niet geslaagd of onbevestigd. /en/collaborate/ niet verstuurd. Controleer de mailbox op testmails en een activatiemail.
+
+Verzendtest herhalen (verstuurt e-mail):
 1. Op preview: /apply, /samenwerken/ en /en/collaborate/ elk een keer invullen met "TEST" als naam en eigen e-mailadres, inclusief "gevonden via".
 2. Controleren: succesmelding, mail in ata.marketing@hotmail.com (ook ongewenste mail), alle velden aanwezig. Een activatiemail van FormSubmit eerst bevestigen.
 3. In de browserconsole na accepteren: `dataLayer` bevat het juiste event.
