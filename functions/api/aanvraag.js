@@ -3,6 +3,13 @@
 const TO = 'ata.marketing@hotmail.com'
 const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
 
+// Verplichte velden per formulier; alles wat hier niet bij hoort wordt geweigerd.
+const FORMS = [
+  { required: ['first_name', 'last_name', 'email', 'phone_code', 'phone', 'website', 'company', 'country', 'city', 'zakelijke_aanvraag'], optional: ['timeline', 'gevonden_via'] },
+  { required: ['Bedrijf en klanten', 'Hulp nodig bij', 'Belangrijkste doel', 'Naam', 'Bedrijfsnaam', 'email', 'Zakelijke aanvraag'], optional: ['Website', 'Gevonden via'] },
+  { required: ['Business and customers', 'Needs help with', 'Main goal', 'Name', 'Business name', 'email', 'Zakelijke aanvraag'], optional: ['Website', 'Gevonden via'] }
+]
+
 const reply = (status, body) => new Response(JSON.stringify(body), {
   status,
   headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }
@@ -10,7 +17,7 @@ const reply = (status, body) => new Response(JSON.stringify(body), {
 
 export async function onRequestPost({ request, env }) {
   const origin = request.headers.get('Origin')
-  if (origin && origin !== new URL(request.url).origin) return reply(403, { success: false })
+  if (origin !== new URL(request.url).origin) return reply(403, { success: false })
   if (!env.RESEND_API_KEY) return reply(503, { success: false, code: 'not_configured' })
   if (Number(request.headers.get('Content-Length')) > 60000) return reply(413, { success: false })
 
@@ -23,14 +30,16 @@ export async function onRequestPost({ request, env }) {
   // Spamveld ingevuld: niets versturen, de bot niet wijzer maken.
   if (data.get('_honey')) return reply(200, { success: true })
 
-  const email = String(data.get('email') || '').trim()
-  const b2b = data.get('zakelijke_aanvraag') || data.get('Zakelijke aanvraag')
-  if (!EMAIL.test(email) || email.length > 254 || !b2b) return reply(400, { success: false })
+  const fields = [...data].filter(([name]) => !name.startsWith('_'))
+  const names = fields.map(([name]) => name)
+  const value = name => String(data.get(name) || '').trim()
+  const known = FORMS.find(({ required, optional }) =>
+    required.every(value) && names.every(name => required.includes(name) || optional.includes(name)))
+  const email = value('email')
+  if (!known || new Set(names).size !== names.length || fields.some(([, v]) => typeof v !== 'string' || v.length > 2000) ||
+      !EMAIL.test(email) || email.length > 254) return reply(400, { success: false })
 
-  const lines = [...data]
-    .filter(([name, value]) => !name.startsWith('_') && typeof value === 'string' && value.trim())
-    .slice(0, 30)
-    .map(([name, value]) => `${name.slice(0, 60)}: ${value.slice(0, 2000)}`)
+  const lines = fields.filter(([, v]) => v.trim()).map(([name, v]) => `${name}: ${v}`)
   const key = request.headers.get('Idempotency-Key')
 
   try {
