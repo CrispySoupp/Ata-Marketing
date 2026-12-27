@@ -86,6 +86,10 @@ Opmerkingen:
 
 PR 2 gemerged (89a3955), deployment fcced0ab geslaagd. Herstelpunt: deployment 2df8ee6c (dd3825c) via Rollback in Cloudflare Pages.
 
+## Formuliertest live (zondag 27 december 2026)
+
+Drie formulieren elk één keer met TEST verzonden. Atilla: mails ontvangen. In de test verscheen geen succesmelding: /apply gaf na 45 s niets, de twee samenwerkingsformulieren toonden de foutmelding na de time-out van 20 s. Open: nagaan of bezoekers de succesmelding zien (anders dubbele aanvragen en geen GA4-conversie).
+
 ## Verplichte productiecontrole direct na publicatie (atamarketing.be)
 
 - [x] (zondag 27 december 2026, commit 89a3955) Live pagina's en redirects: alle sitemap-URL's 200, `/apply.html` 308 naar `/apply`, `/google-ads/` en onbekende URL 404.
