@@ -9,7 +9,7 @@ Alleen voor interne beoordeling. scripts/ valt buiten de Pages-build.
 - Garantie: top 3 aantoonbaar behaald op dag 90, anders volledig betaald trajectbedrag terug als de garantievoorwaarden vervuld zijn. Zoekterm(en), regio, meetlocaties en meetmethode vooraf schriftelijk.
 - Start: na eerste betaling, toegang en benodigde informatie. Eén klant per sector en werkgebied tijdens het traject.
 - Webdesign €500 tot €1.500, SEO/GEO op offerte, Google Ads en Meta Ads niet aangeboden.
-- Case Jasmin: eerste positie in de getoonde Google Maps-resultaten voor "laserontharing Lommel", 4,9 uit 12 reviews, zondag 27 december 2026. Geen claim over blijvende positie, organische positie, stijging of causaliteit.
+- Case Jasmin (copy op opdracht van Atilla, zondag 27 december 2026): volledige website, Google-bedrijfsprofiel en lokale SEO door ATA Marketing, "van nul opgebouwd", nummer 1 op Google Maps voor "laserontharing Lommel", bevestigd in incognitovenster; 4,9 uit 12 reviews. Nuance over garantie en posities staat in de algemene voorwaarden.
 
 - Uitsluitend B2B: ondernemingen en zelfstandigen die voor professionele doeleinden afnemen. Vastgelegd in voorwaarden en aanvraagformulieren.
 
