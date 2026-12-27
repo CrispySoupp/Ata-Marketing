@@ -131,5 +131,6 @@ Drie formulieren elk één keer met TEST verzonden. Atilla: mails ontvangen. In 
 - Oorzaak: FormSubmit antwoordt traag (16 tot 30 s gemeten op verzoeken zonder verzending); de limiet van 20 s gaf een foutmelding terwijl de mail wel aankwam.
 - `form-send.js` + `functions/api/aanvraag.js` (Resend). Zonder `RESEND_API_KEY` valt de browser terug op FormSubmit (limiet 75 s).
 - Getest met nagebootste antwoorden; niet getest: echte verzending, Resend, echt GA4-verkeer.
-- [ ] Resend-account, domein atamarketing.be verifiëren, `RESEND_API_KEY` en `MAIL_FROM` als secret in Cloudflare Pages (preview en productie).
+- [x] Resend: verzenddomein mail.atamarketing.be (Ireland) geverifieerd (gemeld door Atilla).
+- [ ] `RESEND_API_KEY` (alleen verzenden, alleen dit domein) als secret in Cloudflare Pages: eerst preview, vóór publicatie productie.
 - [ ] Privacy: voorwaarden en verwerkersovereenkomst van Resend niet geverifieerd.

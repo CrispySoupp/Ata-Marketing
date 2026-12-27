@@ -51,7 +51,7 @@ export async function onRequestPost({ request, env }) {
         ...(/^[\w-]{8,100}$/.test(key || '') && { 'Idempotency-Key': key })
       },
       body: JSON.stringify({
-        from: env.MAIL_FROM || 'ATA Marketing <onboarding@resend.dev>',
+        from: env.MAIL_FROM || 'ATA Marketing <aanvraag@mail.atamarketing.be>',
         to: [TO],
         reply_to: email,
         subject: String(data.get('_subject') || 'Nieuwe aanvraag — ATA Marketing').slice(0, 150),
