@@ -48,9 +48,9 @@ Bronnen: FOD Economie (identificatiegegevens op bedrijfswebsites) en Richtlijn 2
 - Niet ingebouwd (niet gevraagd): klikken op aanvraagknoppen.
 
 Handmatig in Google Analytics, vóór publicatie:
-- [ ] Verbeterde meting: "Formulierinteracties" uitzetten (anders telt GA4 eigen form_start/form_submit).
-- [ ] Gegevensbewaring controleren: 2 maanden (zo staat het in de privacyverklaring).
-- [ ] Google-signalen uit; gegevensverwerkingsvoorwaarden accepteren.
+- [x] Verbeterde meting: "Formulierinteracties" uitgezet (anders telt GA4 eigen form_start/form_submit).
+- [x] Gegevensbewaring (gebeurtenisgegevens): 2 maanden (zo staat het in de privacyverklaring).
+- [x] Google-signalen uit; gegevensverwerkingsvoorwaarden geaccepteerd. (Bevestigd door Atilla op zondag 27 december 2026; niet door Claude in GA4 gecontroleerd.)
 - [ ] Na publicatie: toestemming geven, in Realtime controleren, en de twee aanvraag-events als belangrijke gebeurtenis markeren.
 
 ## Technische eindcontrole
@@ -63,8 +63,30 @@ FormSubmit blijft het formuliersysteem; de configuratie blijft behouden.
 
 Verzendtest op preview (zondag 27 december 2026): /apply en /samenwerken/ gaven geen antwoord binnen 20 seconden en er kwam geen mail aan. /en/collaborate/ niet verstuurd. Besluit Atilla: mogelijk domeingebonden (niet bewezen), geen verdere debugging op preview.
 
+## Definitieve technische eindcontrole (zondag 27 december 2026, preview cd9c1d7)
+
+Geslaagd:
+- [x] Build en `scripts/check-site.py`: 16 sitemap-URL's, interne links, canonicals, unieke titles en descriptions, één H1, geldige JSON-LD, geen weespagina's, beschermde marketingexpertpagina ongewijzigd.
+- [x] 21 pagina's in Chromium op 1366 px en 360 px: geen horizontale scroll, scriptfouten, ontbrekende bestanden of kapotte ankers; mobiel menu opent. /samenwerken/ en /en/collaborate/ hebben bewust geen menu.
+- [x] GA4: niets vóór toestemming of na weigering; script alleen op (www.)atamarketing.be, niet op preview.
+- [x] Drie formulieren met nagebootste FormSubmit: validatie, succes, weigering, HTTP 500 en netwerkfout; conversie alleen bij succes en toestemming.
+- [x] Preview-deployment geslaagd; preview heeft `x-robots-tag: noindex`. Interne bestanden geven 404.
+- [x] Prijzen (€750, 3 × €250, webdesign €500 tot €1.500) en garantie consistent.
+- [x] Cloudflare: productie = master, preview alleen vanaf preview, build en output juist.
+- [x] Herstelpunt: huidige live deployment 2df8ee6c (master dd3825c) voor Rollback in Cloudflare Pages; `backup/pre-sync-2026-12-25` (a0c942b) aanwezig. Preview is fast-forward op master.
+
+Opmerkingen:
+- De nu live site geeft 200 (homepage) op onbekende URL's; de nieuwe versie heeft een echte 404.
+- `/google-ads/` op preview kan uit de cache nog 200 geven; met een nieuwe query 404 en niet in het buildpakket.
+- /apply heeft geen time-out bij een hangende verbinding (bewust verwijderd in bb87674).
+- Niet getest: echte verzending, echt GA4-verkeer, externe links, Google- en Schema.org-validators.
+
 ## Verplichte productiecontrole direct na publicatie (atamarketing.be)
 
+- [ ] Live pagina's en redirects: alle sitemap-URL's 200, `/apply.html` 308 naar `/apply`, `/google-ads/` en onbekende URL 404.
+- [ ] WWW: `http://` en `https://www.atamarketing.be` met pad en query geven 301 naar het hoofddomein (of herstellen, zie onderaan; alleen met toestemming).
+- [ ] Toestemmingsbanner: vóór keuze en na weigeren geen verzoek naar Google en geen `_ga`-cookie; na accepteren wel.
+- [ ] Sitemap op het live domein controleren en indienen in Google Search Console en Bing Webmaster Tools.
 - [ ] /apply, /samenwerken/ en /en/collaborate/ elk een keer verzenden met "TEST", inclusief "gevonden via". Verstuurt echte e-mail.
 - [ ] Succesmelding zichtbaar en mail ontvangen in ata.marketing@hotmail.com (ook ongewenste mail). Activatiemail van FormSubmit eerst bevestigen en opnieuw verzenden.
 - [ ] Na toestemming voor statistieken: GA4 Realtime toont `aanvraag_profielanalyse` of `aanvraag_samenwerking` alleen na een geslaagde verzending.
