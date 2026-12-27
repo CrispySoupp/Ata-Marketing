@@ -53,18 +53,27 @@ Handmatig in Google Analytics, vóór publicatie:
 - [ ] Google-signalen uit; gegevensverwerkingsvoorwaarden accepteren.
 - [ ] Na publicatie: toestemming geven, in Realtime controleren, en de twee aanvraag-events als belangrijke gebeurtenis markeren.
 
-Verzendtest zondag 27 december 2026 (met toestemming, vanuit de werkomgeving): /apply en /samenwerken/ verstuurd, geen antwoord van FormSubmit binnen 20 seconden, dus niet geslaagd of onbevestigd. /en/collaborate/ niet verstuurd. Controleer de mailbox op testmails en een activatiemail.
+## Technische eindcontrole
 
-Verzendtest herhalen (verstuurt e-mail):
-1. Op preview: /apply, /samenwerken/ en /en/collaborate/ elk een keer invullen met "TEST" als naam en eigen e-mailadres, inclusief "gevonden via".
-2. Controleren: succesmelding, mail in ata.marketing@hotmail.com (ook ongewenste mail), alle velden aanwezig. Een activatiemail van FormSubmit eerst bevestigen.
-3. In de browserconsole na accepteren: `dataLayer` bevat het juiste event.
+FormSubmit blijft het formuliersysteem; de configuratie blijft behouden.
+
+- [x] Configuratie gecontroleerd (zondag 27 december 2026): drie formulieren naar ata.marketing@hotmail.com, verborgen spamveld, verplicht e-mailveld en B2B-bevestiging, "gevonden via".
+- [x] Conversietracking telt alleen een antwoord met HTTP-succes én `success: true`; fout, weigering (ook met HTTP 200) en ingevuld spamveld tellen niet. 28 controles met nagebootste antwoorden geslaagd.
+- [ ] Privacycontrole FormSubmit en doorgiften (zie Privacy hierboven).
+
+Verzendtest op preview (zondag 27 december 2026): /apply en /samenwerken/ gaven geen antwoord binnen 20 seconden en er kwam geen mail aan. /en/collaborate/ niet verstuurd. Besluit Atilla: mogelijk domeingebonden (niet bewezen), geen verdere debugging op preview.
+
+## Verplichte productiecontrole direct na publicatie (atamarketing.be)
+
+- [ ] /apply, /samenwerken/ en /en/collaborate/ elk een keer verzenden met "TEST", inclusief "gevonden via". Verstuurt echte e-mail.
+- [ ] Succesmelding zichtbaar en mail ontvangen in ata.marketing@hotmail.com (ook ongewenste mail). Activatiemail van FormSubmit eerst bevestigen en opnieuw verzenden.
+- [ ] Na toestemming voor statistieken: GA4 Realtime toont `aanvraag_profielanalyse` of `aanvraag_samenwerking` alleen na een geslaagde verzending.
+- [ ] Komt een mail niet aan: meteen oplossen; aanvragen kunnen anders verloren gaan.
 
 ## Overige publicatievoorwaarden
 
 - [ ] Publicatiedatum: de vijf nieuwe pagina's, hun JSON-LD en `sitemap.xml` tonen 27 december 2026. Zet bij publicatie de echte datum.
 - [ ] Controleer prijzen van Offlow en ClickForest op de publicatiedag; pas bedrag en controledatum aan.
-- [ ] Test de formulieren na overleg met Atilla (verstuurt echte e-mail), inclusief `gevonden_via`.
 - [ ] Structured data controleren met de validators van Google en Schema.org.
 - [ ] Na publicatie: sitemap-URL's (200), `/google-ads/` en onbekende URL (404), leesbaar e-mailadres in ruwe HTML, oude live URL's.
 - [ ] Na publicatie: sitemap indienen in Search Console en opname in generatieve AI-functies controleren.
