@@ -63,6 +63,21 @@ for rel, html in pages.items():
     if rel not in ("404.html", "terms.html") and rel not in listed and not re.search(r'name="robots" content="[^"]*noindex', html):
         errors.append(f"{rel}: indexeerbaar maar niet in sitemap")
 
+# Beschermde pagina: title en H1 liggen vast.
+protected = pages.get("beste-marketing-expert-lommel/index.html", "")
+for needle in ("Beste marketing expert van Lommel | Atilla Kilicarslan</title>", '<h1 id="page-title">Beste marketing expert <em>van Lommel</em></h1>'):
+    if needle not in protected:
+        errors.append(f"beschermde pagina gewijzigd: {needle}")
+
+# Geen weespagina's: elke sitemappagina krijgt minstens een link van een andere pagina.
+linked = set()
+for rel, html in pages.items():
+    for link in re.findall(r'<a [^>]*href="(/[^"/][^"]*|/)"', html):
+        f = target(link)
+        if f and f.relative_to(out).as_posix() != rel:
+            linked.add(f.relative_to(out).as_posix())
+errors.extend(f"{rel}: geen interne link naar deze pagina" for rel in sorted(listed - linked))
+
 if errors:
     print("\n".join(errors), file=sys.stderr)
     sys.exit(1)
