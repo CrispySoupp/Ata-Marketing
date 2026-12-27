@@ -32,7 +32,7 @@ Atilla bevestigde op zondag 27 december 2026 de feiten: Google Maps €250 per m
 - [ ] Na publicatie: sitemap-URL's (200), `/google-ads/` en onbekende URL (404), leesbaar e-mailadres in ruwe HTML, oude live URL's.
 - [ ] Na publicatie: sitemap indienen in Search Console en opname in generatieve AI-functies controleren.
 - [ ] 301 van `www` naar het hoofddomein in Cloudflare (alleen met toestemming, zie onderaan).
-- [ ] Ontbrekende bedrijfsgegevens (telefoon, adres, gemeenten, profiel-URL's) en tweede case: alleen toevoegen met echte gegevens.
+- [ ] Ontbrekende bedrijfsgegevens (telefoon, profiel-URL's) en tweede case: alleen toevoegen met echte gegevens.
 
 ## Privacyconcept voor beoordeling
 

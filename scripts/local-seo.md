@@ -23,6 +23,18 @@ Intern (scripts/ valt buiten de build). Zoektermen zijn gekozen uit aanbod en pa
 | /marketing-freelancer-of-bureau/ | marketing freelancer of bureau | freelance marketeer Lommel |
 | /en/ | marketing agency Lommel | marketing expert Lommel |
 
+## Werkgebied (bevestigd door Atilla, zondag 27 december 2026)
+
+Primair: Lommel (homepage en dienstpagina's). Ook: Pelt (Neerpelt, Overpelt), Mol, Leopoldsburg, Balen, Hechtel-Eksel, Hamont-Achel. Op afstand en op locatie, geen publiek bezoekadres.
+
+### Toekomstige lokale landingspagina's (prioriteit, nog niet bouwen)
+
+- [ ] Pelt
+- [ ] Mol
+- [ ] Leopoldsburg
+
+Alleen bouwen met eigen inhoud per gemeente (vragen, voorbeelden, aanpak), geen kopieën van de Lommel-teksten.
+
 ## Niet overgenomen uit het ProfResults-document
 
 Onbewezen of risicovol: titels van ongeveer 200 tekens met "BEST" en "near me"; minimaal 30 pagina's; gemeentepagina's zonder eigen inhoud; foto's met toegevoegde of kunstmatige geotags; AI-gegenereerde bulkteksten of foto's; gekochte citations.
@@ -31,8 +43,8 @@ Onbewezen of risicovol: titels van ongeveer 200 tekens met "BEST" en "near me"; 
 
 Gegevens nodig van Atilla:
 - [ ] Bestaat er een Google-bedrijfsprofiel? Zo ja: link, exacte naam, categorie.
-- [ ] Publiek telefoonnummer en adres, of bedrijf met servicegebied zonder zichtbaar adres. Daarna NAP in footer en structured data aanvullen (eventueel ProfessionalService).
-- [ ] Welke gemeenten worden echt bediend? Daarna `areaServed` en teksten aanvullen.
+- [ ] Publiek telefoonnummer (indien gewenst); daarna NAP in footer en structured data aanvullen.
+- [ ] Google-bedrijfsprofiel instellen als bedrijf met servicegebied: adres verbergen, bovenstaande gemeenten als servicegebied.
 
 Uitvoering:
 - [ ] Nulmeting posities (heatmap) op de primaire termen, plus top 10: reviews, foto's, categorieën.
