@@ -79,7 +79,7 @@ Opmerkingen:
 - De nu live site geeft 200 (homepage) op onbekende URL's; de nieuwe versie heeft een echte 404.
 - `/google-ads/` op preview kan uit de cache nog 200 geven; met een nieuwe query 404 en niet in het buildpakket.
 - /apply heeft geen time-out bij een hangende verbinding (bewust verwijderd in bb87674).
-- Gemeten op zondag 27 december 2026: `https://www.atamarketing.be` geeft 522; `http://atamarketing.be` geeft 301 naar https. `http://www` niet getest.
+- WWW-fout (522) opgelost op zondag 27 december 2026; `http://atamarketing.be` geeft 301 naar https.
 - Niet getest: echte verzending, echt GA4-verkeer, externe links, Google- en Schema.org-validators.
 
 ## Verplichte productiecontrole direct na publicatie (atamarketing.be)
@@ -100,7 +100,7 @@ Opmerkingen:
 - [ ] Structured data controleren met de validators van Google en Schema.org.
 - [ ] Na publicatie: sitemap-URL's (200), `/google-ads/` en onbekende URL (404), leesbaar e-mailadres in ruwe HTML, oude live URL's.
 - [ ] Na publicatie: sitemap indienen in Search Console en opname in generatieve AI-functies controleren.
-- [ ] 301 van `www` naar het hoofddomein in Cloudflare (alleen met toestemming, zie onderaan).
+- [x] 301 van `www` naar het hoofddomein: ingesteld met akkoord van Atilla op zondag 27 december 2026 (Redirect Rule). HTTP en HTTPS met pad en query getest.
 - [ ] Ontbrekende bedrijfsgegevens (telefoon, profiel-URL's) en tweede case: alleen toevoegen met echte gegevens.
 
 ## Bewijs en accounts
@@ -112,7 +112,7 @@ Opmerkingen:
 - Bevestig directe openbare URL’s van Medium, Substack, LinkedIn, bedrijfsprofiel, andere vermeldingen en YouTube. Gebruik alleen publiceerbare, verifieerbare reviews met toestemming.
 - Search Console: controleer sitemapindiening na release, indexering en nulmeting voor klikken, vertoningen en posities. Voor AI-vermeldingen dezelfde vragen, datum, taal, zoekdienst en bronlinks vastleggen. Geen extra tracking buiten de hierboven beschreven GA4-meting zonder akkoord.
 - Bevestig beoogde landen en talen vóór verdere vertalingen en internationale claims. Alleen de homepages vormen een vertaalpaar.
-- WWW 522: aparte toestemming voor Cloudflare vereist. Controleer proxy en TLS voor www. Match alleen http.host eq "www.atamarketing.be". Doel concat("https://atamarketing.be", http.request.uri.path), status 301, query behouden. Test HTTP en HTTPS met pad en query. Laat crawlerbeleid ongemoeid.
+- WWW: Redirect Rule `http.host eq "www.atamarketing.be"`, 301, pad en query behouden. Terugdraaien: regel uitschakelen onder Rules in Cloudflare.
 
 ## Designupgrade (zondag 27 december 2026)
 
