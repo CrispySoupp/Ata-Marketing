@@ -82,10 +82,14 @@ Opmerkingen:
 - WWW-fout (522) opgelost op zondag 27 december 2026; `http://atamarketing.be` geeft 301 naar https.
 - Niet getest: echte verzending, echt GA4-verkeer, externe links, Google- en Schema.org-validators.
 
+## Gepubliceerd op zondag 27 december 2026
+
+PR 2 gemerged (89a3955), deployment fcced0ab geslaagd. Herstelpunt: deployment 2df8ee6c (dd3825c) via Rollback in Cloudflare Pages.
+
 ## Verplichte productiecontrole direct na publicatie (atamarketing.be)
 
-- [ ] Live pagina's en redirects: alle sitemap-URL's 200, `/apply.html` 308 naar `/apply`, `/google-ads/` en onbekende URL 404.
-- [ ] WWW: `http://` en `https://www.atamarketing.be` met pad en query geven 301 naar het hoofddomein (of herstellen, zie onderaan; alleen met toestemming).
+- [x] (zondag 27 december 2026, commit 89a3955) Live pagina's en redirects: alle sitemap-URL's 200, `/apply.html` 308 naar `/apply`, `/google-ads/` en onbekende URL 404.
+- [x] WWW: `http://` en `https://www.atamarketing.be` met pad en query geven 301 naar het hoofddomein (of herstellen, zie onderaan; alleen met toestemming).
 - [ ] Toestemmingsbanner: vóór keuze en na weigeren geen verzoek naar Google en geen `_ga`-cookie; na accepteren wel.
 - [ ] Sitemap op het live domein controleren en indienen in Google Search Console en Bing Webmaster Tools.
 - [ ] /apply, /samenwerken/ en /en/collaborate/ elk een keer verzenden met "TEST", inclusief "gevonden via". Verstuurt echte e-mail.
