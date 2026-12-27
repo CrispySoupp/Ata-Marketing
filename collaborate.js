@@ -71,9 +71,9 @@ form.addEventListener('submit', async event => {
   next.textContent = next.dataset.busy
   failed.hidden = true
   const spam = Boolean(form.querySelector('[name="_honey"]')?.value)
-  const outcome = await window.ataSend(form)
+  const sent = await window.ataSend(form)
   window.ataBusy(next, false)
-  if (outcome === 'ok') {
+  if (sent) {
     form.reset()
     form.hidden = true
     done.hidden = false
@@ -83,10 +83,5 @@ form.addEventListener('submit', async event => {
   }
   failed.hidden = false
   next.textContent = next.dataset.send
-  if (outcome === 'unknown') {
-    // Knoppen blijven uit om een dubbele aanvraag te voorkomen.
-    failed.textContent = window.ataUnknownText()
-    return
-  }
   sending = next.disabled = back.disabled = false
 })

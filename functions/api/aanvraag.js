@@ -1,5 +1,4 @@
-// Verstuurt de drie aanvraagformulieren via Resend. Zonder RESEND_API_KEY antwoordt
-// deze functie 'not_configured' en valt de browser terug op FormSubmit.
+// Verstuurt de drie aanvraagformulieren via Resend. RESEND_API_KEY is een secret in Cloudflare Pages.
 const TO = 'ata.marketing@hotmail.com'
 const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
 

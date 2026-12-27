@@ -126,11 +126,12 @@ Drie formulieren elk één keer met TEST verzonden. Atilla: mails ontvangen. In 
 
 - [x] `premium.css` en `motion.js` op alle pagina's; homepage NL/EN heringedeeld. 21 pagina's op 360, 768 en 1280 px zonder horizontale scroll of fouten; formulieren, toestemming, menu en FAQ opnieuw getest met nagebootste antwoorden. Visuele eindbeoordeling: Atilla.
 
-## Formulierverzending (zondag 27 december 2026, preview)
+## Formulierverzending via Resend (zondag 27 december 2026, preview)
 
-- Oorzaak: FormSubmit antwoordt traag (16 tot 30 s gemeten op verzoeken zonder verzending); de limiet van 20 s gaf een foutmelding terwijl de mail wel aankwam.
-- `form-send.js` + `functions/api/aanvraag.js` (Resend). Zonder `RESEND_API_KEY` valt de browser terug op FormSubmit (limiet 75 s).
-- Getest met nagebootste antwoorden; niet getest: echte verzending, Resend, echt GA4-verkeer.
-- [x] Resend: verzenddomein mail.atamarketing.be (Ireland) geverifieerd (gemeld door Atilla).
-- [ ] `RESEND_API_KEY` (alleen verzenden, alleen dit domein) als secret in Cloudflare Pages: eerst preview, vóór publicatie productie.
-- [ ] Privacy: voorwaarden en verwerkersovereenkomst van Resend niet geverifieerd.
+FormSubmit is verwijderd (vervangt de eerdere FormSubmit-punten hierboven). `form-send.js` + `functions/api/aanvraag.js`, afzender aanvraag@mail.atamarketing.be.
+
+- [x] Echte TEST-verzending op preview, één per formulier: HTTP 200, apply 265 ms, samenwerken 232 ms, collaborate 259 ms; GA4-event alleen in dataLayer (preview stuurt niets).
+- [ ] Atilla: drie mails in de inbox (ook ongewenste mail) bevestigen.
+- [ ] Vóór publicatie: `RESEND_API_KEY` als secret in Cloudflare Pages **productie**. Zonder die sleutel werkt geen enkel formulier.
+- [ ] Privacy: voorwaarden, opslaglocatie en verwerkersovereenkomst van Resend niet geverifieerd.
+- [ ] Optioneel: Cloudflare rate limiting op /api/aanvraag (wijzigt instellingen, akkoord nodig).

@@ -72,9 +72,9 @@ if (form) {
     sending = submit.disabled = true
     window.ataBusy(submit, true)
     const spam = Boolean(form.querySelector('[name="_honey"]')?.value)
-    const outcome = await window.ataSend(form)
+    const sent = await window.ataSend(form)
     window.ataBusy(submit, false)
-    if (outcome === 'ok') {
+    if (sent) {
       form.style.display = 'none'
       const success = document.querySelector('#hero-success, #form-success')
       success.style.display = 'block'
@@ -85,11 +85,6 @@ if (form) {
       return
     }
     error.hidden = false
-    if (outcome === 'unknown') {
-      // Knop blijft uit: nogmaals versturen kan een dubbele aanvraag geven.
-      error.textContent = window.ataUnknownText()
-      return
-    }
     sending = submit.disabled = false
   })
 }
