@@ -9,6 +9,8 @@ errors = []
 
 def target(path):
     path = path.split("#")[0].split("?")[0]
+    if not path.strip("/"):
+        return out / "index.html"
     for c in (path.lstrip("/"), path.lstrip("/") + ".html", path.strip("/") + "/index.html"):
         if (out / c).is_file():
             return out / c
@@ -57,7 +59,8 @@ for url in urls:
             errors.append(f"{rel}: zelfde title of description als {seen[m.group(1)]}")
 
 for rel, html in pages.items():
-    if rel != "404.html" and rel not in listed and not re.search(r'name="robots" content="[^"]*noindex', html):
+    # 404 en de voorwaarden horen bewust niet in de sitemap.
+    if rel not in ("404.html", "terms.html") and rel not in listed and not re.search(r'name="robots" content="[^"]*noindex', html):
         errors.append(f"{rel}: indexeerbaar maar niet in sitemap")
 
 if errors:
