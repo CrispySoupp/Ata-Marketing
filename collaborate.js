@@ -62,6 +62,8 @@ form.addEventListener('submit', async event => {
     const earlier = problem(fields[i])
     if (earlier) return reject(i, earlier)
   }
+  const b2b = form.querySelector('#b2b')
+  if (!b2b.checked) return reject(fields.length - 1, b2b.dataset.message)
   sending = true
   next.disabled = back.disabled = true
   next.textContent = next.dataset.busy

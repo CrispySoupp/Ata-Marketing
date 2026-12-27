@@ -11,6 +11,8 @@ Alleen voor interne beoordeling. scripts/ valt buiten de Pages-build.
 - Webdesign €500 tot €1.500, SEO/GEO op offerte, Google Ads en Meta Ads niet aangeboden.
 - Case Jasmin: eerste positie in de getoonde Google Maps-resultaten voor "laserontharing Lommel", 4,9 uit 12 reviews, zondag 27 december 2026. Geen claim over blijvende positie, organische positie, stijging of causaliteit.
 
+- Uitsluitend B2B: ondernemingen en zelfstandigen die voor professionele doeleinden afnemen. Vastgelegd in voorwaarden en aanvraagformulieren.
+
 ## Open vóór de commerciële start
 
 Bedrijf en juridisch:
@@ -18,7 +20,7 @@ Bedrijf en juridisch:
 - [ ] Telefoonnummer: FOD Economie noemt bij online diensten e-mail en telefoon; laten bevestigen en toevoegen.
 - [ ] Btw-regeling en prijsvermelding (incl., excl. of vrijgesteld), ook in structured data.
 - [ ] Juridische controle van voorwaarden, privacyverklaring en cookiebeleid; daarna conceptmelding en noindex verwijderen.
-- [ ] Klanten uitsluitend ondernemingen? Zo niet: herroepingsrecht van 14 dagen en vroege start op uitdrukkelijk verzoek regelen (niet in de voorwaarden opgenomen).
+- [ ] Juridisch laten bevestigen dat de B2B-bepaling en de bevestiging in de formulieren volstaan, ook voor zelfstandigen en oprichters zonder ondernemingsnummer.
 
 Voorwaarden, nog niet geregeld (niet verzonnen):
 - [ ] Termijn en wijze om terugbetaling aan te vragen en uit te voeren.
