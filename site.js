@@ -41,11 +41,15 @@ function restoreLanguage() {
   if (document.documentElement.lang !== language) setLang(language)
 }
 
-document.querySelectorAll('.lang-btn').forEach(button => {
-  button.addEventListener('click', () => setLang(button.dataset.language))
-})
-restoreLanguage()
-window.addEventListener('pageshow', restoreLanguage)
+if (document.querySelector('button[data-language]')) {
+  document.querySelectorAll('.lang-btn').forEach(button => {
+    button.addEventListener('click', () => setLang(button.dataset.language))
+  })
+  restoreLanguage()
+  window.addEventListener('pageshow', restoreLanguage)
+} else {
+  try { sessionStorage.setItem('ata-language', document.documentElement.lang === 'en' ? 'en' : 'nl') } catch {}
+}
 
 const form = document.querySelector('#apply-form, #hero-form')
 if (form) {
@@ -64,6 +68,7 @@ if (form) {
       document.getElementById('selection-error').hidden = true
     }
     submit.disabled = true
+    const spam = Boolean(form.querySelector('[name="_honey"]')?.value)
     try {
       const response = await fetch('https://formsubmit.co/ajax/ata.marketing@hotmail.com', {
         method: 'POST',
@@ -74,6 +79,7 @@ if (form) {
       if (!response.ok || String(result.success) !== 'true') throw new Error('Submission failed')
       form.style.display = 'none'
       document.querySelector('#hero-success, #form-success').style.display = 'block'
+      if (!spam) window.ataAnalytics?.track('aanvraag_profielanalyse')
     } catch {
       error.hidden = false
     } finally {

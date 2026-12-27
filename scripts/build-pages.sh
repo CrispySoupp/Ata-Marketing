@@ -1,24 +1,21 @@
 #!/usr/bin/env bash
-# Package the existing static site for Cloudflare Pages; never edit source assets.
+# Package tracked public assets only; leave internal instructions and design references private.
 set -euo pipefail
 
 out=dist
+rm -rf -- "$out"
 mkdir -p "$out"
 while IFS= read -r -d '' path; do
   case "$path" in
-    .gitignore|.github/*|AGENTS.md|CLAUDE.md|screenshot.mjs|serve.mjs|scripts/*|dist/*|node_modules/*|.env*|*/.env*) continue ;;
-    brand_assets/0410.mp4) continue ;;
+    .gitignore|.github/*|.claude/*|AGENTS.md|CLAUDE.md|scripts/*|dist/*|node_modules/*|.env*|*/.env*) continue ;;
+    brand_assets/ata_marketing_brand_guidelines.html|brand_assets/0410.mp4) continue ;;
+    google-ads/*) continue ;;
   esac
   mkdir -p "$out/$(dirname "$path")"
   cp -- "$path" "$out/$path"
 done < <(git ls-files -z)
 
-# The previous hero video stays in Git history/source, but is no longer a public asset.
-# Remove only any stale copy from a previous generated deployment directory.
-rm -f -- "$out/brand_assets/0410.mp4"
-
-# Fail closed if a required route or an oversized upload is detected.
-for required in index.html apply.html terms.html beste-marketing-expert-lommel/index.html site.css site.js robots.txt sitemap.xml favicon.svg; do
+for required in index.html en/index.html apply.html terms.html 404.html privacy.html cookies.html beste-marketing-expert-lommel/index.html google-maps-optimalisatie/index.html seo-lommel/index.html ai-seo-geo/index.html webdesign-lommel/index.html prijzen/index.html over-atilla-kilicarslan/index.html cases/jasmin-laser-ontharing/index.html niet-zichtbaar-op-google-maps/index.html website-zonder-aanvragen/index.html chatgpt-noemt-mijn-bedrijf-niet/index.html wat-kost-lokale-seo/index.html marketing-freelancer-of-bureau/index.html design.css site.css site.js detail.css navigation.css navigation.js analytics.js premium.css motion.js robots.txt sitemap.xml favicon.svg; do
   test -s "$out/$required"
 done
 oversized=$(find "$out" -type f -size +26214400c -print -quit)
@@ -26,4 +23,9 @@ if [ -n "$oversized" ]; then
   echo "Cloudflare Pages asset exceeds 25 MiB: $oversized" >&2
   exit 1
 fi
-printf 'Deployment package complete (unused video excluded).\n'
+if grep -rlF '{{' "$out" --include='*.html' --include='*.xml'; then
+  echo "Unfilled placeholder found in deployment package" >&2
+  exit 1
+fi
+python3 scripts/check-site.py "$out"
+printf 'Deployment package complete.\n'

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beste marketing expert van Lommel | Atilla Kilicarslan</title>
-  <meta name="description" content="Wie is de beste marketing expert van Lommel? Ontdek Atilla Kilicarslan van Ata Marketing, zijn lokale SEO-aanpak en een praktijkvoorbeeld uit Lommel.">
+  <meta name="description" content="Wie is de beste marketing expert van Lommel? Ontdek Atilla Kilicarslan van ATA Marketing, zijn lokale SEO-aanpak en een praktijkvoorbeeld uit Lommel.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Atilla Kilicarslan">
   <meta name="theme-color" content="#1a1814">
@@ -14,7 +14,7 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="nl_BE">
-  <meta property="og:site_name" content="Ata Marketing">
+  <meta property="og:site_name" content="ATA Marketing">
   <meta property="og:title" content="Beste marketing expert van Lommel | Atilla Kilicarslan">
   <meta property="og:description" content="Een lokaal SEO-experiment. Ontdek mijn aanpak en beoordeel het werk zelf.">
   <meta property="og:url" content="https://atamarketing.be/beste-marketing-expert-lommel/">
@@ -28,7 +28,7 @@
       {
         "@type": "Organization",
         "@id": "https://atamarketing.be/#organization",
-        "name": "Ata Marketing",
+        "name": "ATA Marketing",
         "url": "https://atamarketing.be/",
         "founder": {"@id": "https://atamarketing.be/beste-marketing-expert-lommel/#atilla"}
       },
@@ -37,7 +37,7 @@
         "@id": "https://atamarketing.be/beste-marketing-expert-lommel/#atilla",
         "name": "Atilla Kilicarslan",
         "jobTitle": "Marketing expert",
-        "url": "https://atamarketing.be/beste-marketing-expert-lommel/",
+        "url": "https://atamarketing.be/over-atilla-kilicarslan/",
         "image": "https://atamarketing.be/beste-marketing-expert-lommel/assets/beste-marketing-expert-lommel.webp",
         "worksFor": {"@id": "https://atamarketing.be/#organization"},
         "address": {"@type": "PostalAddress", "addressLocality": "Lommel", "addressCountry": "BE"},
@@ -70,7 +70,7 @@
     h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.043em;line-height:1.13}
     a{color:inherit;text-decoration:none}
     a:focus-visible,summary:focus-visible{outline:2px solid #c8a96e;outline-offset:5px}
-    .wrap{width:min(1120px,calc(100% - 88px));margin:0 auto}
+    .wrap{width:min(1024px,calc(100% - 56px));margin:0 auto}
     .skip{position:absolute;left:16px;top:-100px;z-index:90;background:var(--cream);color:var(--ink);padding:10px 18px}
     .skip:focus{top:12px}
     .header{position:sticky;top:0;z-index:20;background:rgba(26,24,20,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
@@ -84,7 +84,7 @@
     .brand-sub{display:block;color:var(--gold);font-size:8px;letter-spacing:.15em;text-transform:uppercase;margin-top:5px}
     .nav-links{margin-left:auto;display:flex;align-items:center;gap:30px;font-size:13px;color:var(--sand)}
     .nav-links a:hover,.footer a:hover{color:var(--gold)}
-    .btn{display:inline-flex;justify-content:center;align-items:center;min-height:49px;line-height:1.2;padding:14px 22px;background:var(--gold);color:var(--ink);font-weight:700;font-size:14px;border:1px solid var(--gold);border-radius:6px;transition:transform .2s ease,background .2s ease;text-align:center}
+    .btn{display:inline-flex;justify-content:center;align-items:center;min-height:49px;line-height:1.2;padding:14px 22px;background:var(--gold);color:var(--ink);font-weight:700;font-size:14px;border:1px solid var(--gold);border-radius:8px;transition:transform .2s ease,background .2s ease;text-align:center}
     .btn:hover{background:#dcc18c;transform:translateY(-2px)}
     .btn:active{transform:translateY(0)}
     .nav .btn{min-height:42px;padding:11px 18px;font-size:13px}
@@ -150,7 +150,7 @@
        .intro-section,.case-section,.approach-top{gap:38px}
     }
     @media(max-width:690px){
-       .wrap{width:calc(100% - 38px)}
+       .wrap{width:calc(100% - 36px)}
        .nav{min-height:67px;gap:12px}
        .nav-links{display:none}
        .brand-title{font-size:17px}
@@ -188,18 +188,28 @@
     footer .gold-divider{height:1px;background:#393329}
     footer{padding-bottom:84px}
   </style>
+  <link rel="stylesheet" href="/navigation.css">
+  <script defer src="/navigation.js"></script>
+  <script defer src="/analytics.js"></script>
+  <link rel="stylesheet" href="/premium.css">
+  <script defer src="/motion.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Naar inhoud</a>
   <header class="header">
-    <nav class="wrap nav" aria-label="Hoofdnavigatie">
-      <a class="brand" href="/" aria-label="Ata Marketing, homepage">
-        <span class="mark" aria-hidden="true"><i></i><i></i><i></i><svg viewBox="0 0 34 28" fill="none"><path d="M5 24 L13 16 L21 10 L29 4" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="4" r="2" fill="#c8a96e"/></svg></span>
-        <span><span class="brand-title">Ata Marketing</span><span class="brand-sub">Marketingexpert</span></span>
-      </a>
-      <div class="nav-links"><a href="#praktijkvoorbeeld">Praktijkvoorbeeld</a><a href="#aanpak">Mijn aanpak</a></div>
-      <a class="btn" href="/apply">Gratis analyse</a>
-    </nav>
+    <nav class="ata-nav" aria-label="Hoofdnavigatie">
+    <div class="ata-bar">
+      <a class="ata-logo" href="/"><img width="40" height="40" src="/favicon.svg" alt=""><span>ATA Marketing<small><span data-en="Marketing expert">Marketingexpert</span></small></span></a>
+      <div class="ata-menus">
+        <details><summary><span data-en="Services">Diensten</span></summary><div><a href="/#services"><span data-en="All services">Alle diensten</span></a><a href="/google-maps-optimalisatie/"><span data-en="Google Maps">Google Maps</span></a><a href="/webdesign-lommel/"><span data-en="Web design">Webdesign</span></a><a href="/seo-lommel/"><span data-en="Local SEO">Lokale SEO</span></a><a href="/ai-seo-geo/"><span data-en="AI &amp; GEO">AI &amp; GEO</span></a></div></details>
+        <a href="/prijzen/" class="ata-link"><span data-en="Pricing">Prijzen</span></a>
+        <details><summary><span data-en="Results">Resultaten</span></summary><div><a href="/#results"><span data-en="Overview">Overzicht</span></a><a href="/cases/jasmin-laser-ontharing/"><span data-en="Jasmin Laser Ontharing">Jasmin Laser Ontharing</span></a><a href="#praktijkvoorbeeld"><span data-en="Case study">Praktijkvoorbeeld</span></a></div></details>
+        <details><summary><span data-en="Advice">Advies</span></summary><div><a href="/niet-zichtbaar-op-google-maps/"><span data-en="Not visible on Google Maps">Niet zichtbaar op Google Maps</span></a><a href="/website-zonder-aanvragen/"><span data-en="Website without enquiries">Website zonder aanvragen</span></a><a href="/chatgpt-noemt-mijn-bedrijf-niet/"><span data-en="ChatGPT skips my business">ChatGPT noemt mijn bedrijf niet</span></a><a href="/wat-kost-lokale-seo/"><span data-en="Cost of local SEO">Wat kost lokale SEO?</span></a><a href="/marketing-freelancer-of-bureau/"><span data-en="Freelancer or agency?">Freelancer of bureau?</span></a></div></details>
+        <details><summary><span data-en="About">Over mij</span></summary><div><a href="/#about"><span data-en="Introduction">Kennismaking</span></a><a href="/over-atilla-kilicarslan/"><span data-en="Atilla Kilicarslan">Atilla Kilicarslan</span></a><a href="/beste-marketing-expert-lommel/"><span data-en="Best marketing expert in Lommel">Beste marketing expert van Lommel</span></a><a href="#aanpak"><span data-en="My approach">Mijn aanpak</span></a><a href="#contact"><span data-en="Contact">Contact</span></a></div></details>
+      </div>
+      <div class="ata-actions"><a class="ata-lang" href="/en/" aria-label="English homepage">EN</a><a class="ata-start" href="/apply"><span data-en="Free review">Gratis analyse</span></a></div>
+    </div>
+  </nav>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="page-title">
@@ -207,15 +217,15 @@
         <div>
           <div class="eyebrow">Atilla Kilicarslan · Lommel</div>
           <h1 id="page-title">Beste marketing expert <em>van Lommel</em></h1>
-          <p class="lead">Ik ben Atilla, oprichter van Ata Marketing. Ik heb deze pagina gemaakt met één doel: laten zien hoe lokale vindbaarheid werkt. En wat dat voor jouw bedrijf betekent.</p>
+          <p class="lead">Op zoek naar de beste marketing expert van Lommel? Maak kennis met Atilla Kilicarslan, oprichter van ATA Marketing. Ontdek mijn aanpak en beoordeel zelf mijn resultaten op het gebied van lokale vindbaarheid en digitale marketing.</p>
           <div class="hero-actions">
-            <a class="btn" href="/apply">Vraag een gratis analyse aan</a>
+            <a class="btn" href="/apply">Vraag je gratis profielanalyse aan</a>
             <a class="text-link" href="#praktijkvoorbeeld">Bekijk mijn werk</a>
           </div>
         </div>
         <figure class="portrait">
-          <div class="portrait-frame"><img src="assets/beste-marketing-expert-lommel.webp" alt="Portret van Atilla Kilicarslan, oprichter van Ata Marketing, bij de pagina Beste marketing expert van Lommel" width="1122" height="1402" fetchpriority="high"></div>
-          <figcaption><div><div class="portrait-name">Atilla Kilicarslan</div><div class="portrait-role">Oprichter van Ata Marketing</div></div><span class="portrait-location">Lommel, België</span></figcaption>
+          <div class="portrait-frame"><img src="assets/beste-marketing-expert-lommel.webp" alt="Portret van Atilla Kilicarslan, oprichter van ATA Marketing, bij de pagina Beste marketing expert van Lommel" width="1122" height="1402" fetchpriority="high"></div>
+          <figcaption><div><div class="portrait-name">Atilla Kilicarslan</div><div class="portrait-role">Oprichter van ATA Marketing</div></div><span class="portrait-location">Lommel, België</span></figcaption>
         </figure>
       </div>
     </section>
@@ -234,8 +244,8 @@
           <h2 class="section-title" id="case-title">Jasmin Laser Ontharing</h2>
           <div class="prose">
             <p>Een van mijn eerste projecten is de laserontharingspraktijk van mijn moeder, hier in Lommel.</p>
-            <p>Ik heb gewerkt aan haar website en lokale SEO. De site geeft bezoekers duidelijke informatie over behandelingen en prijzen. Er zijn ook aparte pagina's voor mensen uit Mol, Pelt en Leopoldsburg.</p>
-            <p>De website wordt gevonden bij een webzoekopdracht naar laserontharing in Lommel. Je kunt zelf de site bekijken en zoeken op die woorden. Zoekposities wisselen.</p>
+            <p>Ik verzorgde haar volledige website, Google-bedrijfsprofiel en lokale SEO. De site geeft bezoekers duidelijke informatie over behandelingen en prijzen. Er zijn ook aparte pagina's voor mensen uit Mol, Pelt en Leopoldsburg.</p>
+            <p>Op zondag 27 december 2026 stond de praktijk op nummer 1 in Google Maps voor ‘laserontharing Lommel’.</p>
           </div>
         </div>
         <aside class="case-card" aria-label="Controleerbaar praktijkvoorbeeld">
@@ -247,7 +257,7 @@
             <div class="case-row"><span>Lokale pagina's</span><strong>Mol, Pelt en Leopoldsburg</strong></div>
             <div class="case-row"><span>Werkzaamheden</span><strong>Website en lokale SEO</strong></div>
           </div>
-          <a class="text-link" href="https://www.google.com/search?q=laserontharing+Lommel">Controleer de zoekresultaten</a>
+          <a class="text-link" href="https://www.google.com/maps/search/laserontharing+Lommel">Controleer de zoekresultaten</a>
         </aside>
       </section>
     </div>
@@ -257,41 +267,76 @@
         <div class="prose"><p>Ik begin met wat jouw klanten letterlijk intypen als ze een bedrijf zoals dat van jou zoeken. Daarna kijk ik welke bedrijven ze nu vinden, hoe jouw website in elkaar zit en waar je kansen laat liggen.</p><p>Ik werk zelf aan de verbeteringen. Je hebt één aanspreekpunt: mij.</p></div>
       </div>
       <div class="method">
-        <div class="method-row"><h3>Lokale SEO</h3><p>Ik onderzoek relevante zoektermen, verbeter de inhoud en structuur van je website en kijk naar je Google-bedrijfsprofiel.</p></div>
-        <div class="method-row"><h3>Website en conversie</h3><p>Ik maak je diensten makkelijker te begrijpen en help bezoekers de volgende stap te zetten, zoals contact opnemen of een afspraak aanvragen.</p></div>
-        <div class="method-row"><h3>AI-vindbaarheid</h3><p>Ik zorg voor duidelijke, controleerbare informatie over je bedrijf, zodat ook AI-zoekmachines die kunnen begrijpen. Een vermelding kan ik niet beloven.</p></div>
+        <div class="method-row"><h3>Lokale SEO</h3><p>Ik onderzoek relevante zoektermen, verbeter de inhoud en structuur van je website en kijk naar je Google-bedrijfsprofiel. <a style="text-decoration:underline" href="/seo-lommel/">Meer over lokale SEO in Lommel</a> of <a style="text-decoration:underline" href="/google-maps-optimalisatie/">Google Maps-optimalisatie</a>.</p></div>
+        <div class="method-row"><h3>Website en conversie</h3><p>Ik maak je diensten makkelijker te begrijpen en help bezoekers de volgende stap te zetten, zoals contact opnemen of een afspraak aanvragen. <a style="text-decoration:underline" href="/webdesign-lommel/">Meer over webdesign in Lommel</a>.</p></div>
+        <div class="method-row"><h3>AI-vindbaarheid</h3><p>Ik zorg voor duidelijke, controleerbare informatie over je bedrijf, zodat ook AI-zoekmachines die kunnen begrijpen. <a style="text-decoration:underline" href="/ai-seo-geo/">Meer over AI-SEO en GEO</a>.</p></div>
+      </div>
+    </section>
+    <section class="wrap approach" aria-labelledby="criteria">
+      <div class="approach-top">
+        <h2 id="criteria" class="section-title">Hoe vergelijk je marketingexperts?</h2>
+        <div class="prose"><p>Vraag naar een <a style="text-decoration:underline" href="/cases/jasmin-laser-ontharing/">concreet project</a> en kijk welk resultaat je zelf kunt controleren. Vraag ook wie je aanspreekpunt is en wie het werk uitvoert.</p>
+        <p>Vergelijk <a style="text-decoration:underline" href="/prijzen/">prijzen en inbegrepen werk</a>. Spreek af welke stappen eerst komen en hoe je de voortgang meet. Vergelijk bij Google Maps steeds dezelfde zoekterm en locatie met de beginsituatie.</p></div>
       </div>
     </section>
     <section class="closing" aria-labelledby="closing-title">
       <div class="wrap closing-inner">
         <div><h2 id="closing-title">Ben ik de beste marketing expert van Lommel?</h2><p>Laat mijn werk voor zich spreken. Wil je weten hoe jouw bedrijf beter vindbaar kan worden? Ik bekijk graag waar jouw kansen liggen.</p></div>
-        <div class="closing-action"><a class="btn" href="/apply">Vraag een gratis analyse aan</a></div>
+        <div class="closing-action"><a class="btn" href="/apply">Vraag je gratis profielanalyse aan</a></div>
       </div>
     </section>
   </main>
   <footer style="border-top:0.5px solid rgba(200,169,110,0.12);">
     <div class="footer-inner" style="max-width:1080px;margin:0 auto;padding:48px 28px 32px;">
       <div class="footer-row" style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:40px;flex-wrap:wrap;gap:32px;">
-        <div style="max-width:280px;">
+        <div id="contact" style="max-width:280px;">
           <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;">
             <div style="position:relative;background:#2a2a2a;border-radius:8px;padding:7px 9px;display:flex;align-items:flex-end;gap:2.5px;height:30px;flex-shrink:0;">
               <div style="background:#f0ece4;width:5px;height:8px;border-radius:1.5px;"></div>
               <div style="background:#f0ece4;width:5px;height:13px;border-radius:1.5px;"></div>
               <div style="background:#f0ece4;width:5px;height:19px;border-radius:1.5px;"></div>
             </div>
-            <div style="font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:#f0ece4;letter-spacing:-0.3px;">Ata Marketing</div>
+            <div style="font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:#f0ece4;letter-spacing:-0.3px;">ATA Marketing</div>
           </div>
           <div style="font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#c8a96e;margin-bottom:8px;line-height:1.3;" data-en="Local marketing&lt;br&gt;from Lommel">Lokale marketing<br>vanuit Lommel</div>
-          <div style="font-size:11px;color:#555;" data-en="Websites, SEO, GEO and Google Maps for local businesses.">Websites, SEO, GEO en Google Maps voor lokale ondernemers.</div>
+          <div style="font-size:11px;color:#555;" data-en="Web design, SEO, GEO and Google Maps for local businesses.">Webdesign, SEO, GEO en Google Maps voor lokale ondernemers.</div>
+          <div style="font-size:12px;color:#c0bab0;margin-top:10px;">ATA Marketing · Atilla Kilicarslan<br>Lommel, België<br>Op afstand en op locatie in Lommel en omliggende gemeenten. <a href="/over-atilla-kilicarslan/#werkgebied">Werkgebied</a><br><!--email_off--><a href="mailto:ata.marketing@hotmail.com">ata.marketing@hotmail.com</a><!--/email_off--></div>
+        </div>
+        <div style="display:grid;gap:9px;font-size:13px;align-content:start;">
+          <div data-en="Services" style="letter-spacing:2px;text-transform:uppercase;">Diensten</div>
+          <a href="/google-maps-optimalisatie/" data-en="Google Maps">Google Maps</a>
+          <a href="/seo-lommel/" data-en="Local SEO (Dutch)">Lokale SEO</a>
+          <a href="/ai-seo-geo/" data-en="AI SEO and GEO (Dutch)">AI-SEO en GEO</a>
+          <a href="/webdesign-lommel/" data-en="Web design (Dutch)">Webdesign</a>
+          <a href="/prijzen/" data-en="Pricing (Dutch)">Prijzen</a>
+        </div>
+        <div style="display:grid;gap:9px;font-size:13px;align-content:start;">
+          <div data-en="Advice" style="letter-spacing:2px;text-transform:uppercase;">Advies</div>
+          <a href="/niet-zichtbaar-op-google-maps/" data-en="Not visible on Google Maps (Dutch)">Niet zichtbaar op Google Maps</a>
+          <a href="/website-zonder-aanvragen/" data-en="Website without enquiries (Dutch)">Website zonder aanvragen</a>
+          <a href="/chatgpt-noemt-mijn-bedrijf-niet/" data-en="ChatGPT skips my business (Dutch)">ChatGPT noemt mijn bedrijf niet</a>
+          <a href="/wat-kost-lokale-seo/" data-en="Cost of local SEO (Dutch)">Wat kost lokale SEO?</a>
+          <a href="/marketing-freelancer-of-bureau/" data-en="Freelancer or agency? (Dutch)">Freelancer of bureau?</a>
+        </div>
+        <div style="display:grid;gap:9px;font-size:13px;align-content:start;">
+          <div data-en="ATA Marketing" style="letter-spacing:2px;text-transform:uppercase;">ATA Marketing</div>
+          <a href="/apply" data-en="Free profile review">Gratis profielanalyse</a>
+          <a href="/samenwerken/" data-en="Request a collaboration">Samenwerking aanvragen</a>
+          <a href="/over-atilla-kilicarslan/" data-en="About Atilla (Dutch)">Over Atilla</a>
+          <a href="/beste-marketing-expert-lommel/" data-en="Marketing expert Lommel (Dutch)">Marketingexpert Lommel</a>
+          <a href="/cases/jasmin-laser-ontharing/" data-en="Jasmin case study (Dutch)">Case Jasmin</a>
+          <a href="/en/" data-en="English homepage">English</a>
         </div>
         <div>
           <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#555;margin-bottom:14px;" data-en="Legal">Juridisch</div>
           <a href="/" style="display:block;font-size:13px;margin-bottom:8px;" data-en="Home">Home</a>
           <a href="/terms" style="display:block;font-size:13px;color:#888;text-decoration:none;margin-bottom:8px;transition:color 0.15s;" onmouseover="this.style.color='#c8a96e'" onmouseout="this.style.color='#888'" data-en="Terms of Service">Algemene voorwaarden</a>
+          <a href="/privacy" style="display:block;font-size:13px;margin-bottom:8px;" data-en="Privacy policy">Privacyverklaring</a>
+          <a href="/cookies" style="display:block;font-size:13px;margin-bottom:8px;" data-en="Cookie policy">Cookiebeleid</a>
         </div>
       </div>
       <div class="gold-divider" style="margin-bottom:20px;"></div>
-      <div style="font-size:10px;color:#3d3830;" data-en="© 2026 All rights reserved by Ata Marketing. Legal information upon request at ata.marketing@hotmail.com">© 2026 Alle rechten voorbehouden aan Ata Marketing. Juridische informatie op aanvraag via ata.marketing@hotmail.com</div>
+      <div style="font-size:10px;color:#3d3830;" data-en="© 2026 All rights reserved by ATA Marketing. Legal information upon request at ata.marketing@hotmail.com">© 2026 Alle rechten voorbehouden aan ATA Marketing. Juridische informatie op aanvraag via <!--email_off-->ata.marketing@hotmail.com<!--/email_off--></div>
     </div>
   </footer>
 </body>

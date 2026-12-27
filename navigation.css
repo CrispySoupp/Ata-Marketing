@@ -1,0 +1,75 @@
+.ata-nav,footer {font:400 15px/1.5 'DM Sans',sans-serif;color:#f0ece4;text-align:left}
+.ata-nav {position:sticky;top:0;z-index:60;background:#1a1814fa;border-bottom:1px solid #393329}
+.ata-nav *,.ata-nav,footer * {box-sizing:border-box}
+.ata-bar,.ata-logo,.ata-menus,.ata-actions,.ata-menus summary {display:flex;align-items:center}
+.ata-bar {max-width:1080px;margin:auto;padding:0 28px;justify-content:space-between;min-height:72px}
+.ata-logo {gap:10px;font:700 18px/1.1 'Playfair Display',serif;letter-spacing:-.03em}
+.ata-logo small {display:block;color:#c8a96e;font:500 9px/1.2 'DM Sans',sans-serif;text-transform:uppercase;letter-spacing:1.9px;margin-top:5px}
+.ata-nav a {text-decoration:none;color:inherit}
+.ata-menus {gap:24px;position:relative}
+.ata-menus>.ata-link {font:500 14px/1.4 'DM Sans',sans-serif;padding:14px 0;border-radius:0}
+.ata-menus>.ata-link:hover,.ata-menus>.ata-link:focus-visible {background:none}
+.ata-menus [aria-current="page"] {color:#ebce90}
+.ata-menus details.current>summary {color:#d6b77c}
+.ata-note {margin:4px 12px 6px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#8f887c}
+.ata-burger {display:none}
+.ata-menus details {position:relative;margin:0;padding:0;border:0}
+.ata-menus summary {cursor:pointer;list-style:none;gap:8px;font:500 14px/1.4 'DM Sans',sans-serif;padding:14px 0}
+.ata-menus summary::-webkit-details-marker {display:none}
+.ata-menus summary::after {content:"";width:6px;height:6px;border:solid #c8a96e;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin-top:-3px}
+.ata-menus [open] summary::after {transform:rotate(225deg);margin-top:4px}
+.ata-menus details>div {position:absolute;top:100%;left:-16px;z-index:5;padding:8px;width:268px;background:#24211c;border:1px solid #554731;border-radius:12px;box-shadow:0 16px 36px #0006;max-height:calc(100dvh - 120px);overflow:auto}
+.ata-menus a {display:block;padding:11px 12px;border-radius:7px;font-size:14px}
+.ata-menus a:hover,.ata-menus a:focus-visible {background:#c8a96e1a;color:#ebce90}
+.ata-menus summary:hover,.ata-menus [open] summary,.ata-nav .ata-lang {color:#d6b77c}
+.ata-actions {gap:16px;font-size:13px;font-weight:500}
+.ata-actions .ata-start {padding:12px 18px;border-radius:8px;background:#c8a96e;color:#1a1814}
+.ata-nav :focus-visible {outline:2px solid #efce88;outline-offset:3px}
+footer .footer-inner {padding:44px 28px 32px!important}
+footer .footer-row {display:grid!important;grid-template-columns:1.6fr 1fr 1.35fr 1.15fr 1fr;gap:28px!important}
+footer .footer-row>div:first-child {max-width:none!important}
+#contact {scroll-margin-top:96px}
+@media(max-width:980px){footer .footer-row{grid-template-columns:repeat(2,minmax(0,1fr))}footer .footer-row>div:first-child{grid-column:1/-1}footer .footer-row a{padding-block:4px}}
+footer [data-en] {font-size:13px!important;line-height:1.6!important;color:#c0bab0!important}
+footer [data-en*="Local marketing"] {font:700 19px/1.25 'Playfair Display',serif!important;color:#c8a96e!important}
+footer a[data-en] {color:#dbc08a!important}
+footer .footer-inner>div:last-child {font:400 12px/1.6 'DM Sans',sans-serif!important;overflow-wrap:anywhere}
+@media(max-width:980px){
+ .ata-bar{flex-wrap:wrap;padding:10px 18px}
+ .ata-menus{order:3;flex-wrap:wrap;justify-content:center;width:100%;gap:0 18px}
+ .ata-menus details{position:static}
+ .ata-menus details>div{left:50%;transform:translateX(-50%);width:min(100%,360px)}
+ .has-burger .ata-burger{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:42px;height:42px;padding:0;border:1px solid #554731;border-radius:8px;background:none;cursor:pointer}
+ .ata-burger i{display:block;width:18px;height:2px;border-radius:2px;background:#d6b77c}
+ .open .ata-burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ .open .ata-burger i:nth-child(2){opacity:0}
+ .open .ata-burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ .has-burger .ata-menus{display:none}
+ .has-burger.open .ata-menus{display:block;margin-top:8px;max-height:calc(100dvh - 86px);overflow:auto;overscroll-behavior:contain;border-top:1px solid #393329}
+ .has-burger .ata-menus>*{border-bottom:1px solid #393329}
+ .has-burger .ata-menus summary{justify-content:space-between;padding:15px 4px;font-size:15px}
+ .has-burger .ata-menus>.ata-link{padding:15px 4px;font-size:15px}
+ .has-burger .ata-menus details>div{position:static;transform:none;width:auto;max-height:none;margin-bottom:10px;box-shadow:none}
+ section[id]{scroll-margin-top:80px}
+ footer .footer-inner{padding:34px 18px!important}
+}
+@media(max-width:600px){
+ .ata-logo{font-size:16px;gap:7px}
+ .ata-logo img{width:34px;height:34px}
+ .ata-logo small{font-size:8px;letter-spacing:1.3px}
+ .ata-actions{gap:10px;font-size:12px}
+ .ata-actions .ata-start{padding:10px 12px}
+}
+@media(max-width:430px){.ata-bar{padding-inline:12px}.ata-actions{gap:8px}.ata-actions .ata-start{max-width:118px;text-align:center;line-height:1.25;font-size:11px;padding:8px 10px}}
+@media(max-width:365px){.ata-bar{padding-inline:8px}.ata-logo img{width:28px;height:28px}.ata-logo{font-size:13px;gap:5px}.ata-logo small{font-size:7px;letter-spacing:.8px}.ata-actions{gap:6px}.ata-actions .ata-start{padding:8px 6px;max-width:100px}.has-burger .ata-burger{width:36px;height:38px}}
+
+.hero-question,.service-lead {font:700 clamp(23px,2.4vw,30px)/1.22 'Playfair Display',serif;color:#d4b77a;margin:16px 0}
+#services .service-lead {color:#f0ece4;font-size:clamp(28px,3.2vw,38px);margin:0 0 24px}
+.offer-more {display:inline-block;font-size:14px;color:#d6b77c;text-decoration:underline;text-underline-offset:4px;margin-bottom:18px}
+.service-list {border-top:1px solid #493e2e;margin-top:22px}
+.service-list a {display:grid;align-items:center;grid-template-columns:24% 1fr auto;gap:28px;padding:24px 0;border-bottom:1px solid #493e2e;color:#f0ece4}
+.service-list strong {font:700 23px/1.2 'Playfair Display',serif}
+.service-list span {font:400 15px/1.65 'DM Sans',sans-serif;color:#c0bab0}
+.service-list b {font-size:23px;font-weight:400;color:#c8a96e}
+.service-list a:hover strong,.service-list a:focus-visible strong {color:#c8a96e}
+@media(max-width:650px){.service-list a{grid-template-columns:1fr auto;gap:8px 18px;padding:18px 0}.service-list span{grid-row:2}.service-list b{grid-column:2;grid-row:1}}
