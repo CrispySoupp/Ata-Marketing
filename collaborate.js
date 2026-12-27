@@ -16,7 +16,8 @@ function show(index) {
   form.classList.toggle('back', index < current)
   current = index
   steps.forEach((step, i) => { step.hidden = i !== index })
-  invalid.hidden = failed.hidden = true
+  invalid.hidden = true
+  failed.hidden = true
   count.textContent = count.dataset.template.replace('{n}', index + 1).replace('{total}', steps.length)
   bar.setAttribute('aria-valuenow', index + 1)
   bar.firstElementChild.style.transform = `scaleX(${(index + 1) / steps.length})`
@@ -66,28 +67,21 @@ form.addEventListener('submit', async event => {
   if (!b2b.checked) return reject(fields.length - 1, b2b.dataset.message)
   sending = true
   next.disabled = back.disabled = true
+  window.ataBusy(next, true)
   next.textContent = next.dataset.busy
   failed.hidden = true
   const spam = Boolean(form.querySelector('[name="_honey"]')?.value)
-  try {
-    const response = await fetch('https://formsubmit.co/ajax/ata.marketing@hotmail.com', {
-      method: 'POST',
-      headers: { Accept: 'application/json' },
-      body: new FormData(form),
-      signal: AbortSignal.timeout(20000)
-    })
-    const result = await response.json()
-    if (!response.ok || String(result.success) !== 'true') throw new Error('Submission failed')
+  const sent = await window.ataSend(form)
+  window.ataBusy(next, false)
+  if (sent) {
     form.reset()
     form.hidden = true
     done.hidden = false
     done.focus()
     if (!spam) window.ataAnalytics?.track('aanvraag_samenwerking')
-  } catch {
-    failed.hidden = false
-    next.textContent = next.dataset.send
-  } finally {
-    sending = false
-    next.disabled = back.disabled = false
+    return
   }
+  failed.hidden = false
+  next.textContent = next.dataset.send
+  sending = next.disabled = back.disabled = false
 })

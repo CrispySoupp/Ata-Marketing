@@ -82,10 +82,18 @@ Opmerkingen:
 - WWW-fout (522) opgelost op zondag 27 december 2026; `http://atamarketing.be` geeft 301 naar https.
 - Niet getest: echte verzending, echt GA4-verkeer, externe links, Google- en Schema.org-validators.
 
+## Gepubliceerd op zondag 27 december 2026
+
+PR 2 gemerged (89a3955), deployment fcced0ab geslaagd. Herstelpunt: deployment 2df8ee6c (dd3825c) via Rollback in Cloudflare Pages.
+
+## Formuliertest live (zondag 27 december 2026)
+
+Drie formulieren elk één keer met TEST verzonden. Atilla: mails ontvangen. In de test verscheen geen succesmelding: /apply gaf na 45 s niets, de twee samenwerkingsformulieren toonden de foutmelding na de time-out van 20 s. Open: nagaan of bezoekers de succesmelding zien (anders dubbele aanvragen en geen GA4-conversie).
+
 ## Verplichte productiecontrole direct na publicatie (atamarketing.be)
 
-- [ ] Live pagina's en redirects: alle sitemap-URL's 200, `/apply.html` 308 naar `/apply`, `/google-ads/` en onbekende URL 404.
-- [ ] WWW: `http://` en `https://www.atamarketing.be` met pad en query geven 301 naar het hoofddomein (of herstellen, zie onderaan; alleen met toestemming).
+- [x] (zondag 27 december 2026, commit 89a3955) Live pagina's en redirects: alle sitemap-URL's 200, `/apply.html` 308 naar `/apply`, `/google-ads/` en onbekende URL 404.
+- [x] WWW: `http://` en `https://www.atamarketing.be` met pad en query geven 301 naar het hoofddomein (of herstellen, zie onderaan; alleen met toestemming).
 - [ ] Toestemmingsbanner: vóór keuze en na weigeren geen verzoek naar Google en geen `_ga`-cookie; na accepteren wel.
 - [ ] Sitemap op het live domein controleren en indienen in Google Search Console en Bing Webmaster Tools.
 - [ ] /apply, /samenwerken/ en /en/collaborate/ elk een keer verzenden met "TEST", inclusief "gevonden via". Verstuurt echte e-mail.
@@ -117,3 +125,13 @@ Opmerkingen:
 ## Designupgrade (zondag 27 december 2026)
 
 - [x] `premium.css` en `motion.js` op alle pagina's; homepage NL/EN heringedeeld. 21 pagina's op 360, 768 en 1280 px zonder horizontale scroll of fouten; formulieren, toestemming, menu en FAQ opnieuw getest met nagebootste antwoorden. Visuele eindbeoordeling: Atilla.
+
+## Formulierverzending via Resend (zondag 27 december 2026, preview)
+
+FormSubmit is verwijderd (vervangt de eerdere FormSubmit-punten hierboven). `form-send.js` + `functions/api/aanvraag.js`, afzender aanvraag@mail.atamarketing.be.
+
+- [x] Echte TEST-verzending op preview, één per formulier: HTTP 200, apply 265 ms, samenwerken 232 ms, collaborate 259 ms; GA4-event alleen in dataLayer (preview stuurt niets).
+- [ ] Atilla: drie mails in de inbox (ook ongewenste mail) bevestigen.
+- [ ] Vóór publicatie: `RESEND_API_KEY` als secret in Cloudflare Pages **productie**. Zonder die sleutel werkt geen enkel formulier.
+- [ ] Privacy: voorwaarden, opslaglocatie en verwerkersovereenkomst van Resend niet geverifieerd.
+- [ ] Optioneel: Cloudflare rate limiting op /api/aanvraag (wijzigt instellingen, akkoord nodig).

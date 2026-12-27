@@ -326,10 +326,8 @@
         <div id="form-success" role="status" style="display:none;text-align:center;padding:48px 24px;">
           <div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#f0ece4;line-height:1.4;"><span data-en="Thank you, I’ve received your request.">Bedankt, ik heb je aanvraag ontvangen.</span></div>
         </div>
-        <form id="apply-form" action="https://formsubmit.co/ata.marketing@hotmail.com" method="POST" autocomplete="on" style="display:flex;flex-direction:column;gap:14px;">
-          <input type="hidden" name="_subject" value="New Profile Analysis Request — ATA Marketing">
-          <input type="hidden" name="_next" value="">
-          <input type="hidden" name="_captcha" value="false">
+        <noscript><p class="form-privacy">Dit formulier werkt met JavaScript. Mail me gerust op <a href="mailto:ata.marketing@hotmail.com">ata.marketing@hotmail.com</a>.</p></noscript>
+        <form id="apply-form" method="POST" autocomplete="on" style="display:flex;flex-direction:column;gap:14px;">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
           <!-- Row: First + Last name -->
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
@@ -436,7 +434,7 @@
           <p id="selection-error" hidden data-en="Choose a calling code and a country.">Kies een landcode en een land.</p>
           <p role="alert" hidden data-en="Your request could not be sent. Please try again or email me at ata.marketing@hotmail.com.">Je aanvraag kon niet worden verzonden. Probeer het opnieuw of mail me op ata.marketing@hotmail.com.</p>
           <label class="b2b"><input type="checkbox" name="zakelijke_aanvraag" value="Ja" required> <span data-en="I am requesting this as a business or self-employed person, for professional purposes.">Ik vraag dit aan als onderneming of zelfstandige, voor professionele doeleinden.</span></label>
-          <p class="form-privacy" data-en="Your details are sent by email via FormSubmit. Read the &lt;a href=&quot;/privacy&quot;&gt;privacy policy&lt;/a&gt;.">Je gegevens worden via FormSubmit per e-mail verstuurd. Lees de <a href="/privacy">privacyverklaring</a>.</p>
+          <p class="form-privacy" data-en="Your details are sent by email via Resend. Read the &lt;a href=&quot;/privacy&quot;&gt;privacy policy&lt;/a&gt;.">Je gegevens worden via Resend per e-mail verstuurd. Lees de <a href="/privacy">privacyverklaring</a>.</p>
           <button type="submit" class="btn-submit" style="margin-top:6px;">
             <span data-en="Send request">Aanvraag versturen</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a1814" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -837,6 +835,7 @@
     <button class="lang-btn active" data-language="nl" lang="nl" aria-label="Nederlands" aria-pressed="true">NL</button>
     <button class="lang-btn" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
   </div>
+  <script src="/form-send.js"></script>
   <script src="site.js"></script>
 
   <script>
