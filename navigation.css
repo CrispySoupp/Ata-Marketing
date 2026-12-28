@@ -73,3 +73,8 @@ footer .footer-inner>div:last-child {font:400 12px/1.6 'DM Sans',sans-serif!impo
 .service-list b {font-size:23px;font-weight:400;color:#c8a96e}
 .service-list a:hover strong,.service-list a:focus-visible strong {color:#c8a96e}
 @media(max-width:650px){.service-list a{grid-template-columns:1fr auto;gap:8px 18px;padding:18px 0}.service-list span{grid-row:2}.service-list b{grid-column:2;grid-row:1}}
+footer .footer-social {display:flex;gap:10px;margin-top:16px}
+footer .footer-row .footer-social a {display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border:1px solid #554731;border-radius:8px;color:#c8a96e;transition:color .2s,border-color .2s,background .2s}
+footer .footer-row .footer-social a:hover {color:#efce88;border-color:#c8a96e;background:#c8a96e14}
+footer .footer-social a:focus-visible {outline:2px solid #efce88;outline-offset:3px}
+footer .footer-social svg {width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
