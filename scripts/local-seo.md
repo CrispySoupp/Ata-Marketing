@@ -43,7 +43,7 @@ Onbewezen of risicovol: titels van ongeveer 200 tekens met "BEST" en "near me"; 
 
 Gegevens nodig van Atilla:
 - [ ] Bestaat er een Google-bedrijfsprofiel? Zo ja: link, exacte naam, categorie.
-- [ ] Publiek telefoonnummer (indien gewenst); daarna NAP in footer en structured data aanvullen.
+- [x] Publiek telefoonnummer: +32 456 70 11 25 (bevestigd door Atilla); in footer en structured data. Gebruik exact dit nummer voor alle citations.
 - [ ] Google-bedrijfsprofiel instellen als bedrijf met servicegebied: adres verbergen, bovenstaande gemeenten als servicegebied.
 
 Uitvoering:
