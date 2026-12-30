@@ -17,7 +17,7 @@ Alleen voor interne beoordeling. scripts/ valt buiten de Pages-build.
 
 Bedrijf en juridisch:
 - [ ] KBO-inschrijving, ondernemingsnummer, vestigingsadres; daarna in footer, voorwaarden en privacyverklaring. Tot dan geen betaalde opdrachten zonder juridisch advies.
-- [ ] Telefoonnummer: FOD Economie noemt bij online diensten e-mail en telefoon; laten bevestigen en toevoegen.
+- [x] Telefoonnummer: FOD Economie noemt bij online diensten e-mail en telefoon; +32 456 70 11 25 toegevoegd.
 - [ ] Btw-regeling en prijsvermelding (incl., excl. of vrijgesteld), ook in structured data.
 - [ ] Juridische controle van voorwaarden, privacyverklaring en cookiebeleid; daarna conceptmelding en noindex verwijderen.
 - [ ] Juridisch laten bevestigen dat de B2B-bepaling en de bevestiging in de formulieren volstaan, ook voor zelfstandigen en oprichters zonder ondernemingsnummer.
