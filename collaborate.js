@@ -85,3 +85,7 @@ form.addEventListener('submit', async event => {
   next.textContent = next.dataset.send
   sending = next.disabled = back.disabled = false
 })
+
+// Voorselectie vanuit een pakketknop (?pakket=...).
+const pakket = { 'ai-seo-focus': 'AI SEO Focus', 'ai-seo-complete': 'AI SEO Complete' }[new URLSearchParams(location.search).get('pakket')]
+if (pakket && !fields[1].value) fields[1].value = (document.documentElement.lang === 'en' ? 'I am interested in ' : 'Ik heb interesse in ') + pakket + '.'
