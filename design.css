@@ -140,3 +140,25 @@ body:has(#lang-toggle) footer{padding-bottom:76px!important}
 .tos-p a,.tos-ul a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .detail table:not(:has(tr>:nth-child(3))){min-width:0}
 .b2b{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.5;color:var(--cream);margin-top:16px;cursor:pointer}.b2b input{flex:none;width:18px;height:18px;min-height:0;margin:2px 0 0;padding:0;accent-color:var(--gold)}
+
+/* Pakketten */
+.plans{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 18px}
+.plans-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.plan{display:flex;flex-direction:column;padding:28px 24px;border:1px solid #493e2e;border-radius:20px;background:#211e18;scroll-margin-top:120px;text-align:left}
+.plan-main{border-color:#c8a96e;background:linear-gradient(160deg,#2a2519,#1d1a15 60%)}
+.plan .plan-tag{font-size:11px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#c8a96e;margin:0 0 10px;min-height:2.8em}
+.plan h3{font:700 24px/1.2 'Playfair Display',serif;color:#f0ece4;margin:0 0 16px}
+.plan .plan-price{font-size:15px;color:#ddd5c9;margin:0}
+.plan .plan-price strong{display:block;font:700 40px/1.15 'Playfair Display',serif;color:#f0ece4}
+.plan .plan-term{font-size:12px;line-height:1.5;color:#b4aea5;margin:6px 0 0}
+.plan .plan-text{font-size:14px;line-height:1.65;color:#c0bab0;margin:16px 0}
+.plan ul{list-style:none!important;padding:0!important;margin:0 0 24px!important}
+.plan li{position:relative;padding:9px 0 9px 20px;border-top:1px solid #3a3226;font-size:14px;line-height:1.5;color:#ddd5c9}
+.plan li::before{content:"✓";position:absolute;left:0;color:#c8a96e}
+.plan li a{color:#c8a96e;text-decoration:underline}
+.plan .btn-gold{margin-top:auto;align-self:stretch}
+.plans-note{font-size:14px;color:#c0bab0}.plans-note a{color:#c8a96e;text-decoration:underline;text-underline-offset:4px}
+.packages .service-lead{margin-bottom:24px}
+.detail>section.packages{display:block!important;padding-inline:0!important;border:0!important;background:none!important;margin-block:0!important}
+#pakketten{scroll-margin-top:110px}
+@media(max-width:900px){.plans,.plans-2{grid-template-columns:minmax(0,1fr)}.plan .plan-tag{min-height:0}}

@@ -8,7 +8,8 @@ Alleen voor interne beoordeling. scripts/ valt buiten de Pages-build.
 - Klant behoudt profiel en optimalisaties; na afloop geen rankinggarantie; vervolgdiensten op aanvraag, zonder gepubliceerde prijs.
 - Garantie: top 3 aantoonbaar behaald op dag 90, anders volledig betaald trajectbedrag terug als de garantievoorwaarden vervuld zijn. Zoekterm(en), regio, meetlocaties en meetmethode vooraf schriftelijk.
 - Start: na eerste betaling, toegang en benodigde informatie. Eén klant per sector en werkgebied tijdens het traject.
-- Webdesign €500 tot €1.500, SEO/GEO op offerte, Google Ads en Meta Ads niet aangeboden.
+- Pakketten (woensdag 30 december 2026): AI SEO Focus €395 per maand; Google Maps Ranking €750 voor 90 dagen (of 3 × €250); AI SEO Complete €1.999 per maand, maandelijks opzegbaar, drie maanden aanbevolen.
+- Webdesign €500 tot €1.500, lokale SEO op offerte, Google Ads en Meta Ads niet aangeboden.
 - Case Jasmin (copy op opdracht van Atilla, zondag 27 december 2026): volledige website, Google-bedrijfsprofiel en lokale SEO door ATA Marketing, "van nul opgebouwd", nummer 1 op Google Maps voor "laserontharing Lommel", bevestigd in incognitovenster; 4,9 uit 12 reviews. Nuance over garantie en posities staat in de algemene voorwaarden.
 
 - Uitsluitend B2B: ondernemingen en zelfstandigen die voor professionele doeleinden afnemen. Vastgelegd in voorwaarden en aanvraagformulieren.
@@ -23,6 +24,7 @@ Bedrijf en juridisch:
 - [ ] Juridisch laten bevestigen dat de B2B-bepaling en de bevestiging in de formulieren volstaan, ook voor zelfstandigen en oprichters zonder ondernemingsnummer.
 
 Voorwaarden, nog niet geregeld (niet verzonnen):
+- [ ] AI SEO Focus: opzegging en minimumlooptijd; AI SEO-pakketten: betaalmoment, opzegtermijn en betaalwijze.
 - [ ] Termijn en wijze om terugbetaling aan te vragen en uit te voeren.
 - [ ] Welke medewerking de klant levert en wat bij vertraging, ontbrekende informatie of een geschorst profiel.
 - [ ] Wat bij een gemiste termijnbetaling of voortijdig stoppen.
